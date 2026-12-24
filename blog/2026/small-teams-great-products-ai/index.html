@@ -1,0 +1,532 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Small Teams, Great Products — Now Accelerated by AI | Pradyot H Adavi </title> <meta name="author" content="Pradyot H Adavi"> <meta name="description" content="Why coordination costs and incentives favor small teams — and how AI shrinks them further."> <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/favicon.ico?v=406076dc76d641f8934ddcf89a745848"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://pradyot.adavi.in/blog/2026/small-teams-great-products-ai/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Pradyot</span> H Adavi </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item active"> <a class="nav-link" href="/blog/">blog </a> </li> <li class="nav-item "> <a class="nav-link" href="/repositories/">repositories </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">cv </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Small Teams, Great Products — Now Accelerated by AI</h1> <p class="post-meta"> Created on December 24, 2026 </p> <p class="post-tags"> <a href="/blog/2026"> <i class="fa-solid fa-calendar fa-sm"></i> 2026 </a>   ·   <a href="/blog/tag/engineering-leadership"> <i class="fa-solid fa-hashtag fa-sm"></i> engineering-leadership</a>   <a href="/blog/tag/ai"> <i class="fa-solid fa-hashtag fa-sm"></i> ai</a>   <a href="/blog/tag/economics"> <i class="fa-solid fa-hashtag fa-sm"></i> economics</a>   <a href="/blog/tag/small-teams"> <i class="fa-solid fa-hashtag fa-sm"></i> small-teams</a>   ·   <a href="/blog/category/engineering"> <i class="fa-solid fa-tag fa-sm"></i> engineering</a> </p> </header> <article class="post-content"> <div id="markdown-content"> <p>My hypothesis is simple: <strong>small teams ship great products.</strong> With AI, this belief has accelerated even further.</p> <p>Spend enough time building software and leading engineering teams, and you inevitably confront a stubborn paradox: adding smart, capable people to a product rarely speeds it up proportionally. Past a surprisingly low threshold, roadmaps stretch, decisions slow down, and the product loses the sharp edges that made it feel coherent in the first place.</p> <p>Meanwhile, the evidence behind this hypothesis is too consistent to dismiss as anomalies. WhatsApp served hundreds of millions of users with roughly fifty engineers. Instagram reached thirty million users with a team of thirteen. Closer to home in Indian fintech, Zerodha built one of the country’s largest retail brokerages with a core engineering team of roughly thirty people. More recently, small, craft-focused companies like Linear and Midjourney have punched wildly above their headcount in fiercely competitive markets.</p> <p>It is tempting to attribute this purely to talent density — “just hire better people.” Talent matters, of course. But I think the deeper explanation is structural. Small teams outperform because of <strong>economics and systems dynamics</strong>: lower coordination costs, tighter incentive alignment, and faster feedback loops against reality. And for the first time in software history, AI is shifting those underlying cost curves hard enough to move the equilibrium optimal team size sharply downward.</p> <h2 id="the-combinatorics-of-coordination">The Combinatorics of Coordination</h2> <p>Every engineer knows Fred Brooks’s observation from <a href="https://en.wikipedia.org/wiki/The_Mythical_Man-Month" rel="external nofollow noopener" target="_blank"><em>The Mythical Man-Month</em></a>: adding people to a late project makes it later. The simplest explanation is combinatorial. In a team of <code class="language-plaintext highlighter-rouge">n</code> people, the number of bilateral communication paths grows quadratically as <code class="language-plaintext highlighter-rouge">n(n − 1) / 2</code>. A team of 4 has 6 channels to keep in sync. A team of 12 has 66. A team of 40 has 780.</p> <pre><code class="language-echarts">{
+  "title": {
+    "text": "Communication Paths vs. Team Size",
+    "subtext": "Bilateral channels scale quadratically as n(n − 1) / 2",
+    "left": "center",
+    "top": 4,
+    "itemGap": 6
+  },
+  "tooltip": {
+    "trigger": "axis"
+  },
+  "legend": {
+    "top": 56,
+    "data": ["Bilateral Channels: n(n-1)/2", "Linear Headcount (n)"]
+  },
+  "grid": {
+    "left": "8%",
+    "right": "6%",
+    "top": 98,
+    "bottom": 48,
+    "containLabel": true
+  },
+  "xAxis": {
+    "type": "category",
+    "name": "Team Size (n)",
+    "nameLocation": "middle",
+    "nameGap": 28,
+    "data": ["4", "8", "12", "16", "20", "24", "28", "32", "36", "40"]
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "Channels",
+    "splitLine": {
+      "lineStyle": {
+        "type": "dashed",
+        "opacity": 0.25
+      }
+    }
+  },
+  "series": [
+    {
+      "name": "Bilateral Channels: n(n-1)/2",
+      "type": "line",
+      "smooth": true,
+      "symbol": "circle",
+      "symbolSize": 7,
+      "itemStyle": {
+        "color": "#ef4444"
+      },
+      "lineStyle": {
+        "width": 3,
+        "color": "#ef4444"
+      },
+      "areaStyle": {
+        "color": "rgba(239, 68, 68, 0.10)"
+      },
+      "data": [6, 28, 66, 120, 190, 276, 378, 496, 630, 780],
+      "markPoint": {
+        "symbolSize": 44,
+        "data": [
+          { "name": "n=4", "coord": ["4", 6], "value": "6" },
+          { "name": "n=12", "coord": ["12", 66], "value": "66" },
+          { "name": "n=40", "coord": ["40", 780], "value": "780" }
+        ]
+      },
+      "markArea": {
+        "silent": true,
+        "data": [
+          [
+            {
+              "name": "Shared Context",
+              "xAxis": "4",
+              "itemStyle": { "color": "rgba(16, 185, 129, 0.10)" },
+              "label": { "position": "insideTop", "fontSize": 11 }
+            },
+            { "xAxis": "8" }
+          ],
+          [
+            {
+              "name": "Coordination Tax Zone",
+              "xAxis": "20",
+              "itemStyle": { "color": "rgba(239, 68, 68, 0.08)" },
+              "label": { "position": "insideTop", "fontSize": 11 }
+            },
+            { "xAxis": "40" }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Linear Headcount (n)",
+      "type": "line",
+      "symbol": "none",
+      "itemStyle": {
+        "color": "#94a3b8"
+      },
+      "lineStyle": {
+        "type": "dashed",
+        "width": 2,
+        "color": "#94a3b8"
+      },
+      "data": [4, 8, 12, 16, 20, 24, 28, 32, 36, 40]
+    }
+  ]
+}
+</code></pre> <p><em>Bilateral communication paths <code class="language-plaintext highlighter-rouge">n(n − 1) / 2</code> grow quadratically as headcount increases, quickly dwarfing linear growth in team size.</em></p> <p>Meeting count is only the visible symptom. The real tax is <strong>context fragmentation and cognitive alignment</strong>.</p> <p>A four-person team can hold the entire product — the customer’s frustration, the system’s bottlenecks, the edge cases, and the business trade-offs — inside shared working memory. When someone spots a better abstraction on a Tuesday afternoon, the decision happens over a whiteboard in ten minutes.</p> <p>A forty-person organization cannot share working memory, so it builds proxies for it: product requirement documents, RFCs, alignment meetings, ticket handoffs, architecture boards, and cross-team SLAs. Each artifact is a rational response to scale. Yet collectively, they introduce translation loss at every boundary. By the time an idea travels from user insight to shipped code, it has been rounded down into a compromise nobody is quite passionate about.</p> <p>Great products rarely come from averaging ten reasonable perspectives. They come from coherent judgment executed end to end.</p> <h2 id="coases-boundary-inside-a-product-team">Coase’s Boundary Inside a Product Team</h2> <p>In 1937, economist Ronald Coase asked a deceptively simple question in <a href="https://en.wikipedia.org/wiki/The_Nature_of_the_Firm" rel="external nofollow noopener" target="_blank"><em>The Nature of the Firm</em></a>: if markets are so efficient, why do firms exist at all? His answer was transaction costs. Firms expand up to the point where the internal cost of coordinating one more person equals the cost of obtaining that capability externally.</p> <p>The same trade-off governs the size of a software team.</p> <p>Historically, building an ambitious product required bundling many narrow specialists under one roof — backend, frontend, mobile, infrastructure, data engineering, QA, design, copywriting. Acquiring or executing each discipline outside a dedicated full-time hire carried high friction and fixed cost. You accepted the quadratic coordination penalty because you had no realistic alternative.</p> <p>Over the past twenty years, that boundary steadily shifted. Cloud platforms replaced server rooms. Managed APIs commoditized payments, authentication, search, and observability. Open-source frameworks collapsed boilerplate. Each wave lowered the fixed cost of capabilities that used to require whole sub-teams — quietly shrinking the minimum viable headcount needed to ship a world-class product.</p> <pre><code class="language-mermaid">flowchart TB
+  subgraph E1["2000s: Self-Hosted Era (~30+ Specialists)"]
+    direction LR
+    E1A("Own Servers and Ops") --- E1B("Custom Auth and Billing") --- E1C("Separate Frontend, Backend, QA")
+  end
+
+  subgraph E2["2010s: Cloud and APIs Era (~10-15 Specialists)"]
+    direction LR
+    E2A("Cloud Absorbs Infra") --- E2B("APIs Absorb Plumbing") --- E2C("Leaner Product Squads")
+  end
+
+  subgraph E3["2020s: AI-Native Era (~3-5 Generalists)"]
+    direction LR
+    E3A("AI Compresses Cross-Stack Work") --- E3B("Prototypes in Hours") --- E3C("Minimal Coordination Tax")
+  end
+
+  E1 ==&gt;|"Cloud and OSS lower fixed costs"| E2
+  E2 ==&gt;|"AI collapses execution friction"| E3
+
+  classDef era1 fill:#334155,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
+  classDef era2 fill:#3730a3,stroke:#818cf8,stroke-width:1.5px,color:#ffffff
+  classDef era3 fill:#0f766e,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
+
+  class E1A,E1B,E1C era1
+  class E2A,E2B,E2C era2
+  class E3A,E3B,E3C era3
+
+  style E1 fill:transparent,stroke:#94a3b8,stroke-width:1.5px,stroke-dasharray:5 5
+  style E2 fill:transparent,stroke:#818cf8,stroke-width:1.5px,stroke-dasharray:5 5
+  style E3 fill:transparent,stroke:#2dd4bf,stroke-width:2px,stroke-dasharray:5 5
+</code></pre> <p><em>Each infrastructure wave pushed specialized capabilities outside the team boundary, steadily shrinking the minimum viable team size.</em></p> <h2 id="incentives-ownership-and-principalagent-drift">Incentives, Ownership, and Principal–Agent Drift</h2> <p>Coordination overhead explains why large teams move slowly. Incentive economics explains why they often optimize for the wrong things.</p> <p>In a small team, attribution is unambiguous and feedback from customers is immediate. If the checkout flow breaks or feels clumsy, everyone feels it directly; nobody can hide behind a swimlane. The classic collective-action problem — free-riding on others’ effort — is nearly impossible when every contributor’s work is plainly visible on the surface of the product.</p> <p>As headcount grows, the <a href="https://en.wikipedia.org/wiki/Principal%E2%80%93agent_problem" rel="external nofollow noopener" target="_blank">principal–agent problem</a> creeps inside the engineering org. The gap widens between the real objective (building something customers love and rely on) and the legible internal proxies used to evaluate work (story points closed, design docs authored, services launched, headcount managed).</p> <p>Worse, risk becomes asymmetric. In a large org, the downside of a bold bet that fails is often personal and visible, while the upside is diffused across layers of stakeholders. Rational actors respond by hedging: writing defensive specs, seeking broader consensus, and favoring incremental safety over decisive taste.</p> <pre><code class="language-mermaid">flowchart TB
+  subgraph Small["Small Team: Direct Reality Loop"]
+    direction LR
+    S1("Small Team: Shared Context") --&gt; S2("Ship Fast")
+    S2 --&gt; S3(["Live User Reality"])
+    S3 ==&gt;|"Direct Ownership and Signal"| S1
+  end
+
+  subgraph Large["Large Org: Layered Proxy Loop"]
+    direction LR
+    L1(["User Signal"]) --&gt; L2("PRDs and Alignment")
+    L2 --&gt; L3("Handoffs and Reviews")
+    L3 --&gt; L4("Internal Proxy Metrics")
+    L4 -.-&gt;|"Delayed and Distorted Signal"| L1
+  end
+
+  classDef good fill:#0f766e,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
+  classDef reality fill:#1d4ed8,stroke:#60a5fa,stroke-width:2px,color:#ffffff
+  classDef friction fill:#334155,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
+  classDef drift fill:#991b1b,stroke:#f87171,stroke-width:2px,color:#ffffff
+
+  class S1,S2 good
+  class S3,L1 reality
+  class L2,L3 friction
+  class L4 drift
+
+  style Small fill:transparent,stroke:#2dd4bf,stroke-width:2px,stroke-dasharray:5 5
+  style Large fill:transparent,stroke:#f87171,stroke-width:1.5px,stroke-dasharray:5 5
+</code></pre> <p><em>Small teams close the loop directly against user reality; large organizations add coordination layers where incentives gradually drift toward internal proxies.</em></p> <p>Small teams avoid this drift because they remain <strong>antifragile</strong>. They stay close enough to reality to make small, fast, reversible bets — learning directly from user behavior instead of internal debate.</p> <h2 id="how-ai-rewrites-the-equation">How AI Rewrites the Equation</h2> <p>All three forces — coordination drag, specialist silos, and incentive drift — already favored small teams. AI has pushed that conviction even further, though not for the usual headline reason. Helping engineers write code faster is nice, but typing speed was rarely what held great products back.</p> <p>AI matters because it alters three structural cost curves inside a team:</p> <ol> <li> <strong>It compresses the specialist boundary.</strong> A high-agency generalist equipped with modern AI tools can credibly move across backend services, frontend interfaces, SQL analysis, infrastructure config, automated tests, and documentation without stalling in another team’s backlog. Most handoffs do not disappear because people work harder; they disappear because the work stays inside one person’s head.</li> <li> <strong>It pushes the Coasean boundary inward.</strong> Huge categories of work that historically justified dedicated headcount — glue code, migrations, internal dashboards, regression harnesses, localized copy, first-pass prototypes — drop steeply in marginal execution cost. Meanwhile, the cost of human-to-human coordination stays stubbornly high. When execution gets cheap and coordination stays expensive, economic equilibrium dictates a <strong>smaller</strong> optimal team size.</li> <li> <strong>It collapses the debate-to-reality loop.</strong> Previously, building a working prototype took a sprint, so teams invested weeks debating hypotheticals in slides and docs. When a functional prototype can be built and exercised in an afternoon, speculative arguments lose their reason to exist. Teams replace internal politics with empirical tests against real users.</li> </ol> <pre><code class="language-echarts">{
+  "title": {
+    "text": "How AI Shifts Optimal Team Size",
+    "subtext": "Illustrative cost model: Execution friction + Human coordination overhead",
+    "left": "center",
+    "top": 4,
+    "itemGap": 6
+  },
+  "tooltip": {
+    "trigger": "axis"
+  },
+  "legend": {
+    "top": 56,
+    "data": [
+      "Pre-AI Total Friction",
+      "AI-Era Total Friction",
+      "Coordination Overhead (Unchanged)"
+    ]
+  },
+  "grid": {
+    "left": "8%",
+    "right": "6%",
+    "top": 98,
+    "bottom": 48,
+    "containLabel": true
+  },
+  "xAxis": {
+    "type": "category",
+    "name": "Team Size (n)",
+    "nameLocation": "middle",
+    "nameGap": 28,
+    "data": ["2", "4", "6", "8", "10", "12", "14", "16", "18", "20"]
+  },
+  "yAxis": {
+    "type": "value",
+    "name": "Relative Friction",
+    "splitLine": {
+      "lineStyle": {
+        "type": "dashed",
+        "opacity": 0.25
+      }
+    }
+  },
+  "series": [
+    {
+      "name": "Pre-AI Total Friction",
+      "type": "line",
+      "smooth": true,
+      "symbol": "circle",
+      "symbolSize": 6,
+      "itemStyle": {
+        "color": "#6366f1"
+      },
+      "lineStyle": {
+        "width": 3,
+        "color": "#6366f1"
+      },
+      "data": [138.0, 94.7, 76.3, 69.0, 68.3, 72.3, 79.9, 90.6, 104.0, 120.0],
+      "markPoint": {
+        "symbolSize": 48,
+        "data": [
+          { "name": "Pre-AI Optimum", "coord": ["10", 68.3], "value": "n=10" }
+        ]
+      },
+      "markLine": {
+        "silent": true,
+        "symbol": ["none", "none"],
+        "lineStyle": {
+          "type": "dotted",
+          "width": 2,
+          "color": "#6366f1"
+        },
+        "data": [
+          {
+            "xAxis": "10",
+            "label": { "formatter": "Pre-AI Optimum", "position": "insideEndTop" }
+          }
+        ]
+      }
+    },
+    {
+      "name": "AI-Era Total Friction",
+      "type": "line",
+      "smooth": true,
+      "symbol": "circle",
+      "symbolSize": 7,
+      "itemStyle": {
+        "color": "#10b981"
+      },
+      "lineStyle": {
+        "width": 3.5,
+        "color": "#10b981"
+      },
+      "areaStyle": {
+        "color": "rgba(16, 185, 129, 0.10)"
+      },
+      "data": [23.0, 18.0, 18.8, 23.0, 30.0, 39.4, 51.1, 65.0, 81.0, 99.1],
+      "markPoint": {
+        "symbolSize": 48,
+        "data": [
+          { "name": "AI-Era Optimum", "coord": ["4", 18.0], "value": "n=4" }
+        ]
+      },
+      "markLine": {
+        "silent": true,
+        "symbol": ["none", "none"],
+        "lineStyle": {
+          "type": "dotted",
+          "width": 2,
+          "color": "#10b981"
+        },
+        "data": [
+          {
+            "xAxis": "4",
+            "label": { "formatter": "AI Optimum", "position": "insideEndTop" }
+          }
+        ]
+      },
+      "markArea": {
+        "silent": true,
+        "data": [
+          [
+            {
+              "name": "Equilibrium Shifts Left",
+              "xAxis": "4",
+              "itemStyle": { "color": "rgba(16, 185, 129, 0.08)" },
+              "label": { "position": "insideTop", "fontSize": 11 }
+            },
+            { "xAxis": "10" }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Coordination Overhead (Unchanged)",
+      "type": "line",
+      "smooth": true,
+      "symbol": "none",
+      "itemStyle": {
+        "color": "#f59e0b"
+      },
+      "lineStyle": {
+        "type": "dashed",
+        "width": 2,
+        "color": "#f59e0b"
+      },
+      "data": [0.5, 3.0, 7.5, 14.0, 22.5, 33.0, 45.5, 60.0, 76.5, 95.0]
+    }
+  ]
+}
+</code></pre> <p><em>Illustrative economic model: AI sharply lowers execution and specialization friction on the left side of the curve while human coordination overhead on the right remains unchanged, pulling the optimal team size to the left.</em></p> <p>In short, AI does not merely raise the output of each engineer. It strips away the coordination tax that previously forced teams to grow before they could be ambitious.</p> <h2 id="the-new-bottleneck-judgment-and-verification">The New Bottleneck: Judgment and Verification</h2> <p>When execution becomes abundant, scarcity moves elsewhere. The binding constraints on a small, AI-leveraged team become <strong>problem selection, architectural judgment, product taste, and rigorous verification</strong>.</p> <p>AI is a multiplier, not a substitute for discipline. A small team with muddled priorities and weak taste will simply produce incoherent features, bloated surfaces, and subtle bugs faster than before. In high-stakes domains — payments, risk, fraud, security, distributed reliability — writing the code was never the hardest part. Knowing what <em>must</em> hold true under adversarial conditions, what edge cases will break at scale, and what <em>not</em> to build at all matters more than ever.</p> <pre><code class="language-mermaid">flowchart TB
+  subgraph Upstream["Upstream: Human Scarcity"]
+    direction LR
+    U1("Problem Selection") --- U2("Product Taste and Architecture")
+  end
+
+  subgraph Middle["Middle: AI-Compressed Execution"]
+    direction LR
+    M1("High-Agency Generalists") --&gt; M2("AI-Amplified Code, Tests, and Prototypes")
+  end
+
+  subgraph Downstream["Downstream: Human Scarcity"]
+    direction LR
+    D1("Rigorous Verification") --- D2("Edge Cases, Risk, and Reliability")
+  end
+
+  R(["Live User Reality"])
+
+  Upstream --&gt; Middle
+  Middle --&gt; Downstream
+  Downstream --&gt; R
+  R ==&gt;|"Fast Empirical Feedback"| Upstream
+
+  classDef upstream fill:#3730a3,stroke:#818cf8,stroke-width:2px,color:#ffffff
+  classDef middle fill:#0f766e,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
+  classDef downstream fill:#92400e,stroke:#fbbf24,stroke-width:2px,color:#ffffff
+  classDef reality fill:#1d4ed8,stroke:#60a5fa,stroke-width:2px,color:#ffffff
+
+  class U1,U2 upstream
+  class M1,M2 middle
+  class D1,D2 downstream
+  class R reality
+
+  style Upstream fill:transparent,stroke:#818cf8,stroke-width:2px,stroke-dasharray:5 5
+  style Middle fill:transparent,stroke:#2dd4bf,stroke-width:2px,stroke-dasharray:5 5
+  style Downstream fill:transparent,stroke:#fbbf24,stroke-width:2px,stroke-dasharray:5 5
+</code></pre> <p><em>As AI compresses execution in the middle of the loop, leverage and scarcity concentrate upstream in problem selection and downstream in verification.</em></p> <p>This also poses an uncomfortable challenge for engineering leadership. For decades, organizational prestige and career progression were tethered to headcount — managing larger teams was the standard proxy for larger impact. That incentive directly fights the new economics. The highest-leverage leaders going forward will design smaller, end-to-end accountable teams with clear problem ownership, minimal handoffs, and uncompromising standards for verification.</p> <h2 id="small-by-design">Small by Design</h2> <p>For most of software history, staying small was a temporary constraint — something startups endured until funding allowed them to “scale the team.” With AI, staying small shifts from a constraint into a durable structural advantage — which is why my conviction that small teams ship great products has only grown stronger.</p> <p>Great products have always carried the unmistakable coherence of a few minds working in tight sync. The quadratic drag of coordination, the friction of specialized silos, and the quiet decay of principal–agent drift are all natural consequences of headcount. AI does not erase those laws of human organizations — it simply lets small teams refuse to pay them for far longer.</p> <p>Ambition no longer requires an army. It requires a sharp problem, tight feedback loops, strong judgment, and a small team trusted to own the whole thing.</p> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Pradyot H Adavi. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://photos.google.com/" target="_blank" rel="external nofollow noopener">Google Photos</a>. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer src="https://cdn.jsdelivr.net/npm/mermaid@10.7.0/dist/mermaid.min.js" integrity="sha256-TtLOdUA8mstPoO6sGvHIGx2ceXrrX4KgIItO06XOn8A=" crossorigin="anonymous"></script> <script defer src="/assets/al_charts/js/mermaid-setup.js" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js" integrity="sha256-QvgynZibb2U53SsVu98NggJXYqwRL7tg3FeyfXvPOUY=" crossorigin="anonymous"></script> <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/theme/dark-fresh-cut.js" integrity="sha256-sm6Ui9w41++ZCWmIWDLC18a6ki72FQpWDiYTDxEPXwU=" crossorigin="anonymous"></script> <script defer src="/assets/al_charts/js/echarts-setup.js" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script async src="https://www.googletagmanager.com/gtag/js?id=G-K1CZ5V19VV"></script> <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() {
+    window.dataLayer.push(arguments);
+  }
+  gtag("js", new Date());
+  gtag("config", "G-K1CZ5V19VV");
+</script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "about",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-blog",
+          title: "blog",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
+        },{id: "nav-repositories",
+          title: "repositories",
+          description: "Github profile summary and repositories.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/repositories/";
+          },
+        },{id: "nav-cv",
+          title: "cv",
+          description: "A breif overview of my career spaning over 10 year in the information technology.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "post-small-teams-great-products-now-accelerated-by-ai",
+        
+          title: "Small Teams, Great Products — Now Accelerated by AI",
+        
+        description: "Why coordination costs and incentives favor small teams — and how AI shrinks them further.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/small-teams-great-products-ai/";
+          
+        },
+      },{id: "news-a-long-announcement-with-details",
+          title: 'A long announcement with details',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/announcement_2/";
+            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
+          title: 'A simple inline announcement with Markdown emoji! <img class="emoji" title=":sparkles:" alt=":sparkles:" src="https://github.githubassets.com/images/icons/emoji/unicode/2728.png" height="20" width="20"> <img class="emoji" title=":smile:" alt=":smile:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f604.png" height="20" width="20">',
+          description: "",
+          section: "News",},{id: "news-completed-10-years-with-flipkart-engineering-https-www-flipkartcareers-com-aboutus-sparkles-sparkles",
+          title: 'Completed 10 years with [Flipkart Engineering](https://www.flipkartcareers.com/#!/aboutus) <img class="emoji" title=":sparkles:" alt=":sparkles:" src="https://github.githubassets.com/images/icons/emoji/unicode/2728.png" height="20" width="20"> <img class="emoji" title=":sparkles:" alt=":sparkles:" src="https://github.githubassets.com/images/icons/emoji/unicode/2728.png" height="20" width="20">',
+          description: "",
+          section: "News",},{id: "projects-project-1",
+          title: 'project 1',
+          description: "with background image",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/1_project/";
+            },},{id: "projects-project-2",
+          title: 'project 2',
+          description: "a project with a background image and giscus comments",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2_project/";
+            },},{id: "projects-project-3-with-very-long-name",
+          title: 'project 3 with very long name',
+          description: "a project that redirects to another website",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_project/";
+            },},{id: "projects-project-4",
+          title: 'project 4',
+          description: "another without an image",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_project/";
+            },},{id: "projects-project-5",
+          title: 'project 5',
+          description: "a project with a background image",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/5_project/";
+            },},{id: "projects-project-6",
+          title: 'project 6',
+          description: "a project with no image",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_project/";
+            },},{id: "projects-project-7",
+          title: 'project 7',
+          description: "with background image",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/7_project/";
+            },},{id: "projects-project-8",
+          title: 'project 8',
+          description: "an other project with a background image and giscus comments",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/8_project/";
+            },},{id: "projects-project-9",
+          title: 'project 9',
+          description: "another project with an image 🎉",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/9_project/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%61%64%61%76%69.%70%72%61%64%79%6F%74%38%39@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/pradyothadavi", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/pradyothadavi", "_blank");
+        },
+      },{
+        id: 'social-x',
+        title: 'X',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://twitter.com/pradyothadavi", "_blank");
+        },
+      },{
+        id: 'social-rss',
+        title: 'RSS Feed',
+        section: 'Socials',
+        handler: () => {
+          window.open("/feed.xml", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> </body> </html>

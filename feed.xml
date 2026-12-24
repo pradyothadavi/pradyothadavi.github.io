@@ -1,935 +1,350 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://pradyot.adavi.in/feed.xml" rel="self" type="application/atom+xml"/><link href="https://pradyot.adavi.in/" rel="alternate" type="text/html" hreflang="en"/><updated>2026-12-13T08:17:29+00:00</updated><id>https://pradyot.adavi.in/feed.xml</id><title type="html">blank</title><subtitle>Personal website. Based on [*folio](https://github.com/bogoli/-folio) design. </subtitle><entry><title type="html">a post with tabs</title><link href="https://pradyot.adavi.in/blog/2024/tabs/" rel="alternate" type="text/html" title="a post with tabs"/><published>2024-05-01T00:32:13+00:00</published><updated>2024-05-01T00:32:13+00:00</updated><id>https://pradyot.adavi.in/blog/2024/tabs</id><content type="html" xml:base="https://pradyot.adavi.in/blog/2024/tabs/"><![CDATA[<p>This is how a post with <a href="https://github.com/Ovski4/jekyll-tabs">tabs</a> looks like. Note that the tabs could be used for different purposes, not only for code.</p> <h2 id="first-tabs">First tabs</h2> <p>To add tabs, use the following syntax:</p> <div class="language-liquid highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="cp">{%</span><span class="w"> </span><span class="nt">tabs</span><span class="w"> </span><span class="nv">group-name</span><span class="w"> </span><span class="cp">%}</span>
-
-<span class="cp">{%</span><span class="w"> </span><span class="nt">tab</span><span class="w"> </span><span class="nv">group-name</span><span class="w"> </span><span class="nv">tab-name-1</span><span class="w"> </span><span class="cp">%}</span>
-
-Content 1
-
-<span class="cp">{%</span><span class="w"> </span><span class="nt">endtab</span><span class="w"> </span><span class="cp">%}</span>
-
-<span class="cp">{%</span><span class="w"> </span><span class="nt">tab</span><span class="w"> </span><span class="nv">group-name</span><span class="w"> </span><span class="nv">tab-name-2</span><span class="w"> </span><span class="cp">%}</span>
-
-Content 2
-
-<span class="cp">{%</span><span class="w"> </span><span class="nt">endtab</span><span class="w"> </span><span class="cp">%}</span>
-
-<span class="cp">{%</span><span class="w"> </span><span class="nt">endtabs</span><span class="w"> </span><span class="cp">%}</span>
-</code></pre></div></div> <p>With this you can generate visualizations like:</p> <ul id="log" class="tab" data-tab="ad120e13-d280-4270-bdd8-6d7e0916f5d0" data-name="log"> <li class="active" id="log-php"> <a href="#">php </a> </li> <li id="log-js"> <a href="#">js </a> </li> <li id="log-ruby"> <a href="#">ruby </a> </li> </ul> <ul class="tab-content" id="ad120e13-d280-4270-bdd8-6d7e0916f5d0" data-name="log"> <li class="active"> <div class="language-php highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">var_dump</span><span class="p">(</span><span class="s1">'hello'</span><span class="p">);</span>
-</code></pre></div></div> </li> <li> <div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nx">console</span><span class="p">.</span><span class="nf">log</span><span class="p">(</span><span class="dl">"</span><span class="s2">hello</span><span class="dl">"</span><span class="p">);</span>
-</code></pre></div></div> </li> <li> <div class="language-javascript highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nx">pputs</span> <span class="dl">'</span><span class="s1">hello</span><span class="dl">'</span>
-</code></pre></div></div> </li> </ul> <h2 id="another-example">Another example</h2> <ul id="data-struct" class="tab" data-tab="c689d34a-7588-4cf5-8a84-4650a83e15b3" data-name="data-struct"> <li class="active" id="data-struct-yaml"> <a href="#">yaml </a> </li> <li id="data-struct-json"> <a href="#">json </a> </li> </ul> <ul class="tab-content" id="c689d34a-7588-4cf5-8a84-4650a83e15b3" data-name="data-struct"> <li class="active"> <div class="language-yaml highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="na">hello</span><span class="pi">:</span>
-  <span class="pi">-</span> <span class="s2">"</span><span class="s">whatsup"</span>
-  <span class="pi">-</span> <span class="s2">"</span><span class="s">hi"</span>
-</code></pre></div></div> </li> <li> <div class="language-json highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">{</span><span class="w">
-  </span><span class="nl">"hello"</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">"whatsup"</span><span class="p">,</span><span class="w"> </span><span class="s2">"hi"</span><span class="p">]</span><span class="w">
-</span><span class="p">}</span><span class="w">
-</span></code></pre></div></div> </li> </ul> <h2 id="tabs-for-something-else">Tabs for something else</h2> <ul id="something-else" class="tab" data-tab="863217ba-4ec8-47f4-9e41-bb086f21f26a" data-name="something-else"> <li class="active" id="something-else-text"> <a href="#">text </a> </li> <li id="something-else-quote"> <a href="#">quote </a> </li> <li id="something-else-list"> <a href="#">list </a> </li> </ul> <ul class="tab-content" id="863217ba-4ec8-47f4-9e41-bb086f21f26a" data-name="something-else"> <li class="active"> <p>Regular text</p> </li> <li> <blockquote> <p>A quote</p> </blockquote> </li> <li> <p>Hipster list</p> <ul> <li>brunch</li> <li>fixie</li> <li>raybans</li> <li>messenger bag</li> </ul> </li> </ul>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="code"/><summary type="html"><![CDATA[this is what included tabs in a post could look like]]></summary></entry><entry><title type="html">a post with typograms</title><link href="https://pradyot.adavi.in/blog/2024/typograms/" rel="alternate" type="text/html" title="a post with typograms"/><published>2024-04-29T23:36:10+00:00</published><updated>2024-04-29T23:36:10+00:00</updated><id>https://pradyot.adavi.in/blog/2024/typograms</id><content type="html" xml:base="https://pradyot.adavi.in/blog/2024/typograms/"><![CDATA[<p>This is an example post with some <a href="https://github.com/google/typograms/">typograms</a> code.</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">typograms
-</span><span class="sb">+----+
-|    |---&gt; My first diagram!
-+----+</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>Which generates:</p> <pre><code class="language-typograms">+----+
-|    |---&gt; My first diagram!
-+----+
-</code></pre> <p>Another example:</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">typograms
-</span><span class="sb">.------------------------.
-|.----------------------.|
-||"https://example.com" ||
-|'----------------------'|
-| ______________________ |
-||                      ||
-||   Welcome!           ||
-||                      ||
-||                      ||
-||  .----------------.  ||
-||  | username       |  ||
-||  '----------------'  ||
-||  .----------------.  ||
-||  |"*******"       |  ||
-||  '----------------'  ||
-||                      ||
-||  .----------------.  ||
-||  |   "Sign-up"    |  ||
-||  '----------------'  ||
-||                      ||
-|+----------------------+|
-.------------------------.</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>which generates:</p> <pre><code class="language-typograms">.------------------------.
-|.----------------------.|
-||"https://example.com" ||
-|'----------------------'|
-| ______________________ |
-||                      ||
-||   Welcome!           ||
-||                      ||
-||                      ||
-||  .----------------.  ||
-||  | username       |  ||
-||  '----------------'  ||
-||  .----------------.  ||
-||  |"*******"       |  ||
-||  '----------------'  ||
-||                      ||
-||  .----------------.  ||
-||  |   "Sign-up"    |  ||
-||  '----------------'  ||
-||                      ||
-|+----------------------+|
-.------------------------.
-</code></pre> <p>For more examples, check out the <a href="https://google.github.io/typograms/#examples">typograms documentation</a>.</p>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="diagrams"/><summary type="html"><![CDATA[this is what included typograms code could look like]]></summary></entry><entry><title type="html">a post that can be cited</title><link href="https://pradyot.adavi.in/blog/2024/post-citation/" rel="alternate" type="text/html" title="a post that can be cited"/><published>2024-04-28T15:06:00+00:00</published><updated>2024-04-28T15:06:00+00:00</updated><id>https://pradyot.adavi.in/blog/2024/post-citation</id><content type="html" xml:base="https://pradyot.adavi.in/blog/2024/post-citation/"><![CDATA[<p>This is an example post that can be cited. The content of the post ends here, while the citation information is automatically provided below. The only thing needed is for you to set the <code class="language-plaintext highlighter-rouge">citation</code> key in the front matter to <code class="language-plaintext highlighter-rouge">true</code>.</p>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="citation"/><summary type="html"><![CDATA[this is what a post that can be cited looks like]]></summary></entry><entry><title type="html">a post with pseudo code</title><link href="https://pradyot.adavi.in/blog/2024/pseudocode/" rel="alternate" type="text/html" title="a post with pseudo code"/><published>2024-04-15T00:01:00+00:00</published><updated>2024-04-15T00:01:00+00:00</updated><id>https://pradyot.adavi.in/blog/2024/pseudocode</id><content type="html" xml:base="https://pradyot.adavi.in/blog/2024/pseudocode/"><![CDATA[<p>This is an example post with some pseudo code rendered by <a href="https://github.com/SaswatPadhi/pseudocode.js">pseudocode</a>. The example presented here is the same as the one in the <a href="https://saswat.padhi.me/pseudocode.js/">pseudocode.js</a> documentation, with only one simple but important change: everytime you would use <code class="language-plaintext highlighter-rouge">$</code>, you should use <code class="language-plaintext highlighter-rouge">$$</code> instead. Also, note that the <code class="language-plaintext highlighter-rouge">pseudocode</code> key in the front matter is set to <code class="language-plaintext highlighter-rouge">true</code> to enable the rendering of pseudo code. As an example, using this code:</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">pseudocode
-</span><span class="sb">% This quicksort algorithm is extracted from Chapter 7, Introduction to Algorithms (3rd edition)
-\begin{algorithm}
-\caption{Quicksort}
-\begin{algorithmic}
-\PROCEDURE{Quicksort}{$$A, p, r$$}
-    \IF{$$p &lt; r$$}
-        \STATE $$q = $$ \CALL{Partition}{$$A, p, r$$}
-        \STATE \CALL{Quicksort}{$$A, p, q - 1$$}
-        \STATE \CALL{Quicksort}{$$A, q + 1, r$$}
-    \ENDIF
-\ENDPROCEDURE
-\PROCEDURE{Partition}{$$A, p, r$$}
-    \STATE $$x = A[r]$$
-    \STATE $$i = p - 1$$
-    \FOR{$$j = p$$ \TO $$r - 1$$}
-        \IF{$$A[j] &lt; x$$}
-            \STATE $$i = i + 1$$
-            \STATE exchange
-            $$A[i]$$ with $$A[j]$$
-        \ENDIF
-        \STATE exchange $$A[i]$$ with $$A[r]$$
-    \ENDFOR
-\ENDPROCEDURE
-\end{algorithmic}
-\end{algorithm}</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>Generates:</p> <pre><code class="language-pseudocode">% This quicksort algorithm is extracted from Chapter 7, Introduction to Algorithms (3rd edition)
-\begin{algorithm}
-\caption{Quicksort}
-\begin{algorithmic}
-\PROCEDURE{Quicksort}{$$A, p, r$$}
-    \IF{$$p &lt; r$$}
-        \STATE $$q = $$ \CALL{Partition}{$$A, p, r$$}
-        \STATE \CALL{Quicksort}{$$A, p, q - 1$$}
-        \STATE \CALL{Quicksort}{$$A, q + 1, r$$}
-    \ENDIF
-\ENDPROCEDURE
-\PROCEDURE{Partition}{$$A, p, r$$}
-    \STATE $$x = A[r]$$
-    \STATE $$i = p - 1$$
-    \FOR{$$j = p$$ \TO $$r - 1$$}
-        \IF{$$A[j] &lt; x$$}
-            \STATE $$i = i + 1$$
-            \STATE exchange
-            $$A[i]$$ with $$A[j]$$
-        \ENDIF
-        \STATE exchange $$A[i]$$ with $$A[r]$$
-    \ENDFOR
-\ENDPROCEDURE
-\end{algorithmic}
-\end{algorithm}
-</code></pre>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="code"/><summary type="html"><![CDATA[this is what included pseudo code could look like]]></summary></entry><entry><title type="html">a post with code diff</title><link href="https://pradyot.adavi.in/blog/2024/code-diff/" rel="alternate" type="text/html" title="a post with code diff"/><published>2024-01-27T19:22:00+00:00</published><updated>2024-01-27T19:22:00+00:00</updated><id>https://pradyot.adavi.in/blog/2024/code-diff</id><content type="html" xml:base="https://pradyot.adavi.in/blog/2024/code-diff/"><![CDATA[<p>You can display diff code by using the regular markdown syntax:</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">diff
-</span><span class="gh">diff --git a/sample.js b/sample.js
-index 0000001..0ddf2ba
-</span><span class="gd">--- a/sample.js
-</span><span class="gi">+++ b/sample.js
-</span><span class="p">@@ -1 +1 @@</span>
-<span class="gd">-console.log("Hello World!")
-</span><span class="gi">+console.log("Hello from Diff2Html!")</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>Which generates:</p> <div class="language-diff highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gh">diff --git a/sample.js b/sample.js
-index 0000001..0ddf2ba
-</span><span class="gd">--- a/sample.js
-</span><span class="gi">+++ b/sample.js
-</span><span class="p">@@ -1 +1 @@</span>
-<span class="gd">-console.log("Hello World!")
-</span><span class="gi">+console.log("Hello from Diff2Html!")
-</span></code></pre></div></div> <p>But this is difficult to read, specially if you have a large diff. You can use <a href="https://diff2html.xyz/">diff2html</a> to display a more readable version of the diff. For this, just use <code class="language-plaintext highlighter-rouge">diff2html</code> instead of <code class="language-plaintext highlighter-rouge">diff</code> for the code block language:</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">diff2html
-</span><span class="sb">diff --git a/sample.js b/sample.js
-index 0000001..0ddf2ba
---- a/sample.js
-+++ b/sample.js
-@@ -1 +1 @@
--console.log("Hello World!")
-+console.log("Hello from Diff2Html!")</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>If we use a longer example, for example <a href="https://github.com/rtfpessoa/diff2html/commit/c2c253d3e3f8b8b267f551e659f72b44ca2ac927">this commit from diff2html</a>, it will generate the following output:</p> <pre><code class="language-diff2html">From 2aaae31cc2a37bfff83430c2c914b140bee59b6a Mon Sep 17 00:00:00 2001
-From: Rodrigo Fernandes &lt;rtfrodrigo@gmail.com&gt;
-Date: Sun, 9 Oct 2016 16:41:54 +0100
-Subject: [PATCH 1/2] Initial template override support
-
----
- scripts/hulk.js                    |  4 ++--
- src/diff2html.js                   |  3 +--
- src/file-list-printer.js           | 11 ++++++++---
- src/hoganjs-utils.js               | 29 +++++++++++++++++------------
- src/html-printer.js                |  6 ++++++
- src/line-by-line-printer.js        |  6 +++++-
- src/side-by-side-printer.js        |  6 +++++-
- test/file-list-printer-tests.js    |  2 +-
- test/hogan-cache-tests.js          | 18 +++++++++++++++---
- test/line-by-line-tests.js         |  3 +--
- test/side-by-side-printer-tests.js |  3 +--
- 11 files changed, 62 insertions(+), 29 deletions(-)
-
-diff --git a/scripts/hulk.js b/scripts/hulk.js
-index 5a793c18..a4b1a4d5 100755
---- a/scripts/hulk.js
-+++ b/scripts/hulk.js
-@@ -173,11 +173,11 @@ function namespace(name) {
- // write a template foreach file that matches template extension
- templates = extractFiles(options.argv.remain)
-   .map(function(file) {
--    var openedFile = fs.readFileSync(file, 'utf-8');
-+    var openedFile = fs.readFileSync(file, 'utf-8').trim();
-     var name;
-     if (!openedFile) return;
-     name = namespace(path.basename(file).replace(/\..*$/, ''));
--    openedFile = removeByteOrderMark(openedFile.trim());
-+    openedFile = removeByteOrderMark(openedFile);
-     openedFile = wrap(file, name, openedFile);
-     if (!options.outputdir) return openedFile;
-     fs.writeFileSync(path.join(options.outputdir, name + '.js')
-diff --git a/src/diff2html.js b/src/diff2html.js
-index 21b0119e..64e138f5 100644
---- a/src/diff2html.js
-+++ b/src/diff2html.js
-@@ -7,7 +7,6 @@
-
- (function() {
-   var diffParser = require('./diff-parser.js').DiffParser;
--  var fileLister = require('./file-list-printer.js').FileListPrinter;
-   var htmlPrinter = require('./html-printer.js').HtmlPrinter;
-
-   function Diff2Html() {
-@@ -43,7 +42,7 @@
-
-     var fileList = '';
-     if (configOrEmpty.showFiles === true) {
--      fileList = fileLister.generateFileList(diffJson, configOrEmpty);
-+      fileList = htmlPrinter.generateFileListSummary(diffJson, configOrEmpty);
-     }
-
-     var diffOutput = '';
-diff --git a/src/file-list-printer.js b/src/file-list-printer.js
-index e408d9b2..1e0a2c61 100644
---- a/src/file-list-printer.js
-+++ b/src/file-list-printer.js
-@@ -8,11 +8,16 @@
- (function() {
-   var printerUtils = require('./printer-utils.js').PrinterUtils;
-
--  var hoganUtils = require('./hoganjs-utils.js').HoganJsUtils;
-+  var hoganUtils;
-+
-   var baseTemplatesPath = 'file-summary';
-   var iconsBaseTemplatesPath = 'icon';
-
--  function FileListPrinter() {
-+  function FileListPrinter(config) {
-+    this.config = config;
-+
-+    var HoganJsUtils = require('./hoganjs-utils.js').HoganJsUtils;
-+    hoganUtils = new HoganJsUtils(config);
-   }
-
-   FileListPrinter.prototype.generateFileList = function(diffFiles) {
-@@ -38,5 +43,5 @@
-     });
-   };
-
--  module.exports.FileListPrinter = new FileListPrinter();
-+  module.exports.FileListPrinter = FileListPrinter;
- })();
-diff --git a/src/hoganjs-utils.js b/src/hoganjs-utils.js
-index 9949e5fa..0dda08d7 100644
---- a/src/hoganjs-utils.js
-+++ b/src/hoganjs-utils.js
-@@ -8,18 +8,19 @@
- (function() {
-   var fs = require('fs');
-   var path = require('path');
--
-   var hogan = require('hogan.js');
-
-   var hoganTemplates = require('./templates/diff2html-templates.js');
-
--  var templatesPath = path.resolve(__dirname, 'templates');
-+  var extraTemplates;
-
--  function HoganJsUtils() {
-+  function HoganJsUtils(configuration) {
-+    this.config = configuration || {};
-+    extraTemplates = this.config.templates || {};
-   }
-
--  HoganJsUtils.prototype.render = function(namespace, view, params, configuration) {
--    var template = this.template(namespace, view, configuration);
-+  HoganJsUtils.prototype.render = function(namespace, view, params) {
-+    var template = this.template(namespace, view);
-     if (template) {
-       return template.render(params);
-     }
-@@ -27,17 +28,16 @@
-     return null;
-   };
-
--  HoganJsUtils.prototype.template = function(namespace, view, configuration) {
--    var config = configuration || {};
-+  HoganJsUtils.prototype.template = function(namespace, view) {
-     var templateKey = this._templateKey(namespace, view);
-
--    return this._getTemplate(templateKey, config);
-+    return this._getTemplate(templateKey);
-   };
-
--  HoganJsUtils.prototype._getTemplate = function(templateKey, config) {
-+  HoganJsUtils.prototype._getTemplate = function(templateKey) {
-     var template;
-
--    if (!config.noCache) {
-+    if (!this.config.noCache) {
-       template = this._readFromCache(templateKey);
-     }
-
-@@ -53,6 +53,7 @@
-
-     try {
-       if (fs.readFileSync) {
-+        var templatesPath = path.resolve(__dirname, 'templates');
-         var templatePath = path.join(templatesPath, templateKey);
-         var templateContent = fs.readFileSync(templatePath + '.mustache', 'utf8');
-         template = hogan.compile(templateContent);
-@@ -66,12 +67,16 @@
-   };
-
-   HoganJsUtils.prototype._readFromCache = function(templateKey) {
--    return hoganTemplates[templateKey];
-+    return extraTemplates[templateKey] || hoganTemplates[templateKey];
-   };
-
-   HoganJsUtils.prototype._templateKey = function(namespace, view) {
-     return namespace + '-' + view;
-   };
-
--  module.exports.HoganJsUtils = new HoganJsUtils();
-+  HoganJsUtils.prototype.compile = function(templateStr) {
-+    return hogan.compile(templateStr);
-+  };
-+
-+  module.exports.HoganJsUtils = HoganJsUtils;
- })();
-diff --git a/src/html-printer.js b/src/html-printer.js
-index 585d5b66..13f83047 100644
---- a/src/html-printer.js
-+++ b/src/html-printer.js
-@@ -8,6 +8,7 @@
- (function() {
-   var LineByLinePrinter = require('./line-by-line-printer.js').LineByLinePrinter;
-   var SideBySidePrinter = require('./side-by-side-printer.js').SideBySidePrinter;
-+  var FileListPrinter = require('./file-list-printer.js').FileListPrinter;
-
-   function HtmlPrinter() {
-   }
-@@ -22,5 +23,10 @@
-     return sideBySidePrinter.generateSideBySideJsonHtml(diffFiles);
-   };
-
-+  HtmlPrinter.prototype.generateFileListSummary = function(diffJson, config) {
-+    var fileListPrinter = new FileListPrinter(config);
-+    return fileListPrinter.generateFileList(diffJson);
-+  };
-+
-   module.exports.HtmlPrinter = new HtmlPrinter();
- })();
-diff --git a/src/line-by-line-printer.js b/src/line-by-line-printer.js
-index b07eb53c..d230bedd 100644
---- a/src/line-by-line-printer.js
-+++ b/src/line-by-line-printer.js
-@@ -11,7 +11,8 @@
-   var utils = require('./utils.js').Utils;
-   var Rematch = require('./rematch.js').Rematch;
-
--  var hoganUtils = require('./hoganjs-utils.js').HoganJsUtils;
-+  var hoganUtils;
-+
-   var genericTemplatesPath = 'generic';
-   var baseTemplatesPath = 'line-by-line';
-   var iconsBaseTemplatesPath = 'icon';
-@@ -19,6 +20,9 @@
-
-   function LineByLinePrinter(config) {
-     this.config = config;
-+
-+    var HoganJsUtils = require('./hoganjs-utils.js').HoganJsUtils;
-+    hoganUtils = new HoganJsUtils(config);
-   }
-
-   LineByLinePrinter.prototype.makeFileDiffHtml = function(file, diffs) {
-diff --git a/src/side-by-side-printer.js b/src/side-by-side-printer.js
-index bbf1dc8d..5e3033b3 100644
---- a/src/side-by-side-printer.js
-+++ b/src/side-by-side-printer.js
-@@ -11,7 +11,8 @@
-   var utils = require('./utils.js').Utils;
-   var Rematch = require('./rematch.js').Rematch;
-
--  var hoganUtils = require('./hoganjs-utils.js').HoganJsUtils;
-+  var hoganUtils;
-+
-   var genericTemplatesPath = 'generic';
-   var baseTemplatesPath = 'side-by-side';
-   var iconsBaseTemplatesPath = 'icon';
-@@ -26,6 +27,9 @@
-
-   function SideBySidePrinter(config) {
-     this.config = config;
-+
-+    var HoganJsUtils = require('./hoganjs-utils.js').HoganJsUtils;
-+    hoganUtils = new HoganJsUtils(config);
-   }
-
-   SideBySidePrinter.prototype.makeDiffHtml = function(file, diffs) {
-diff --git a/test/file-list-printer-tests.js b/test/file-list-printer-tests.js
-index a502a46f..60ea3208 100644
---- a/test/file-list-printer-tests.js
-+++ b/test/file-list-printer-tests.js
-@@ -1,6 +1,6 @@
- var assert = require('assert');
-
--var fileListPrinter = require('../src/file-list-printer.js').FileListPrinter;
-+var fileListPrinter = new (require('../src/file-list-printer.js').FileListPrinter)();
-
- describe('FileListPrinter', function() {
-   describe('generateFileList', function() {
-diff --git a/test/hogan-cache-tests.js b/test/hogan-cache-tests.js
-index 190bf6f8..3bb754ac 100644
---- a/test/hogan-cache-tests.js
-+++ b/test/hogan-cache-tests.js
-@@ -1,6 +1,6 @@
- var assert = require('assert');
-
--var HoganJsUtils = require('../src/hoganjs-utils.js').HoganJsUtils;
-+var HoganJsUtils = new (require('../src/hoganjs-utils.js').HoganJsUtils)();
- var diffParser = require('../src/diff-parser.js').DiffParser;
-
- describe('HoganJsUtils', function() {
-@@ -21,16 +21,28 @@ describe('HoganJsUtils', function() {
-       });
-       assert.equal(emptyDiffHtml, result);
-     });
-+
-     it('should render view without cache', function() {
-       var result = HoganJsUtils.render('generic', 'empty-diff', {
-         contentClass: 'd2h-code-line',
-         diffParser: diffParser
-       }, {noCache: true});
--      assert.equal(emptyDiffHtml + '\n', result);
-+      assert.equal(emptyDiffHtml, result);
-     });
-+
-     it('should return null if template is missing', function() {
--      var result = HoganJsUtils.render('generic', 'missing-template', {}, {noCache: true});
-+      var hoganUtils = new (require('../src/hoganjs-utils.js').HoganJsUtils)({noCache: true});
-+      var result = hoganUtils.render('generic', 'missing-template', {});
-       assert.equal(null, result);
-     });
-+
-+    it('should allow templates to be overridden', function() {
-+      var emptyDiffTemplate = HoganJsUtils.compile('&lt;p&gt;&lt;/p&gt;');
-+
-+      var config = {templates: {'generic-empty-diff': emptyDiffTemplate}};
-+      var hoganUtils = new (require('../src/hoganjs-utils.js').HoganJsUtils)(config);
-+      var result = hoganUtils.render('generic', 'empty-diff', {myName: 'Rodrigo Fernandes'});
-+      assert.equal('&lt;p&gt;Rodrigo Fernandes&lt;/p&gt;', result);
-+    });
-   });
- });
-diff --git a/test/line-by-line-tests.js b/test/line-by-line-tests.js
-index 1cd92073..8869b3df 100644
---- a/test/line-by-line-tests.js
-+++ b/test/line-by-line-tests.js
-@@ -14,7 +14,7 @@ describe('LineByLinePrinter', function() {
-         '            File without changes\n' +
-         '        &lt;/div&gt;\n' +
-         '    &lt;/td&gt;\n' +
--        '&lt;/tr&gt;\n';
-+        '&lt;/tr&gt;';
-
-       assert.equal(expected, fileHtml);
-     });
-@@ -422,7 +422,6 @@ describe('LineByLinePrinter', function() {
-         '        &lt;/div&gt;\n' +
-         '    &lt;/td&gt;\n' +
-         '&lt;/tr&gt;\n' +
--        '\n' +
-         '                &lt;/tbody&gt;\n' +
-         '            &lt;/table&gt;\n' +
-         '        &lt;/div&gt;\n' +
-diff --git a/test/side-by-side-printer-tests.js b/test/side-by-side-printer-tests.js
-index 76625f8e..771daaa5 100644
---- a/test/side-by-side-printer-tests.js
-+++ b/test/side-by-side-printer-tests.js
-@@ -14,7 +14,7 @@ describe('SideBySidePrinter', function() {
-         '            File without changes\n' +
-         '        &lt;/div&gt;\n' +
-         '    &lt;/td&gt;\n' +
--        '&lt;/tr&gt;\n';
-+        '&lt;/tr&gt;';
-
-       assert.equal(expectedRight, fileHtml.right);
-       assert.equal(expectedLeft, fileHtml.left);
-@@ -324,7 +324,6 @@ describe('SideBySidePrinter', function() {
-         '        &lt;/div&gt;\n' +
-         '    &lt;/td&gt;\n' +
-         '&lt;/tr&gt;\n' +
--        '\n' +
-         '                    &lt;/tbody&gt;\n' +
-         '                &lt;/table&gt;\n' +
-         '            &lt;/div&gt;\n' +
-
-From f3cadb96677d0eb82fc2752dc3ffbf35ca9b5bdb Mon Sep 17 00:00:00 2001
-From: Rodrigo Fernandes &lt;rtfrodrigo@gmail.com&gt;
-Date: Sat, 15 Oct 2016 13:21:22 +0100
-Subject: [PATCH 2/2] Allow uncompiled templates
-
----
- README.md                 |  3 +++
- src/hoganjs-utils.js      |  7 +++++++
- test/hogan-cache-tests.js | 24 +++++++++++++++++++++++-
- 3 files changed, 33 insertions(+), 1 deletion(-)
-
-diff --git a/README.md b/README.md
-index 132c8a28..46909f25 100644
---- a/README.md
-+++ b/README.md
-@@ -98,6 +98,9 @@ The HTML output accepts a Javascript object with configuration. Possible options
-   - `synchronisedScroll`: scroll both panes in side-by-side mode: `true` or `false`, default is `false`
-   - `matchWordsThreshold`: similarity threshold for word matching, default is 0.25
-   - `matchingMaxComparisons`: perform at most this much comparisons for line matching a block of changes, default is `2500`
-+  - `templates`: object with previously compiled templates to replace parts of the html
-+  - `rawTemplates`: object with raw not compiled templates to replace parts of the html
-+  &gt; For more information regarding the possible templates look into [src/templates](https://github.com/rtfpessoa/diff2html/tree/master/src/templates)
-
- ## Diff2HtmlUI Helper
-
-diff --git a/src/hoganjs-utils.js b/src/hoganjs-utils.js
-index 0dda08d7..b2e9c275 100644
---- a/src/hoganjs-utils.js
-+++ b/src/hoganjs-utils.js
-@@ -17,6 +17,13 @@
-   function HoganJsUtils(configuration) {
-     this.config = configuration || {};
-     extraTemplates = this.config.templates || {};
-+
-+    var rawTemplates = this.config.rawTemplates || {};
-+    for (var templateName in rawTemplates) {
-+      if (rawTemplates.hasOwnProperty(templateName)) {
-+        if (!extraTemplates[templateName]) extraTemplates[templateName] = this.compile(rawTemplates[templateName]);
-+      }
-+    }
-   }
-
-   HoganJsUtils.prototype.render = function(namespace, view, params) {
-diff --git a/test/hogan-cache-tests.js b/test/hogan-cache-tests.js
-index 3bb754ac..a34839c0 100644
---- a/test/hogan-cache-tests.js
-+++ b/test/hogan-cache-tests.js
-@@ -36,7 +36,7 @@ describe('HoganJsUtils', function() {
-       assert.equal(null, result);
-     });
-
--    it('should allow templates to be overridden', function() {
-+    it('should allow templates to be overridden with compiled templates', function() {
-       var emptyDiffTemplate = HoganJsUtils.compile('&lt;p&gt;&lt;/p&gt;');
-
-       var config = {templates: {'generic-empty-diff': emptyDiffTemplate}};
-@@ -44,5 +44,27 @@ describe('HoganJsUtils', function() {
-       var result = hoganUtils.render('generic', 'empty-diff', {myName: 'Rodrigo Fernandes'});
-       assert.equal('&lt;p&gt;Rodrigo Fernandes&lt;/p&gt;', result);
-     });
-+
-+    it('should allow templates to be overridden with uncompiled templates', function() {
-+      var emptyDiffTemplate = '&lt;p&gt;&lt;/p&gt;';
-+
-+      var config = {rawTemplates: {'generic-empty-diff': emptyDiffTemplate}};
-+      var hoganUtils = new (require('../src/hoganjs-utils.js').HoganJsUtils)(config);
-+      var result = hoganUtils.render('generic', 'empty-diff', {myName: 'Rodrigo Fernandes'});
-+      assert.equal('&lt;p&gt;Rodrigo Fernandes&lt;/p&gt;', result);
-+    });
-+
-+    it('should allow templates to be overridden giving priority to compiled templates', function() {
-+      var emptyDiffTemplate = HoganJsUtils.compile('&lt;p&gt;&lt;/p&gt;');
-+      var emptyDiffTemplateUncompiled = '&lt;p&gt;Not used!&lt;/p&gt;';
-+
-+      var config = {
-+        templates: {'generic-empty-diff': emptyDiffTemplate},
-+        rawTemplates: {'generic-empty-diff': emptyDiffTemplateUncompiled}
-+      };
-+      var hoganUtils = new (require('../src/hoganjs-utils.js').HoganJsUtils)(config);
-+      var result = hoganUtils.render('generic', 'empty-diff', {myName: 'Rodrigo Fernandes'});
-+      assert.equal('&lt;p&gt;Rodrigo Fernandes&lt;/p&gt;', result);
-+    });
-   });
- });
-</code></pre>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="code"/><summary type="html"><![CDATA[this is how you can display code diffs]]></summary></entry><entry><title type="html">a post with advanced image components</title><link href="https://pradyot.adavi.in/blog/2024/advanced-images/" rel="alternate" type="text/html" title="a post with advanced image components"/><published>2024-01-27T11:46:00+00:00</published><updated>2024-01-27T11:46:00+00:00</updated><id>https://pradyot.adavi.in/blog/2024/advanced-images</id><content type="html" xml:base="https://pradyot.adavi.in/blog/2024/advanced-images/"><![CDATA[<p>This is an example post with advanced image components.</p> <h2 id="image-slider">Image Slider</h2> <p>This is a simple image slider. It uses the <a href="https://swiperjs.com/">Swiper</a> library. Check the <a href="https://swiperjs.com/demos">examples page</a> for more information of what you can achieve with it.</p> <swiper-container keyboard="true" navigation="true" pagination="true" pagination-clickable="true" pagination-dynamic-bullets="true" rewind="true"> <swiper-slide> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/9-480.webp 480w,/assets/img/9-800.webp 800w,/assets/img/9-1400.webp 1400w," type="image/webp" sizes="95vw"/> <img src="/assets/img/9.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"/> </picture> </figure> </swiper-slide> <swiper-slide> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/7-480.webp 480w,/assets/img/7-800.webp 800w,/assets/img/7-1400.webp 1400w," type="image/webp" sizes="95vw"/> <img src="/assets/img/7.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"/> </picture> </figure> </swiper-slide> <swiper-slide> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/8-480.webp 480w,/assets/img/8-800.webp 800w,/assets/img/8-1400.webp 1400w," type="image/webp" sizes="95vw"/> <img src="/assets/img/8.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"/> </picture> </figure> </swiper-slide> <swiper-slide> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/10-480.webp 480w,/assets/img/10-800.webp 800w,/assets/img/10-1400.webp 1400w," type="image/webp" sizes="95vw"/> <img src="/assets/img/10.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"/> </picture> </figure> </swiper-slide> <swiper-slide> <figure> <picture> <source class="responsive-img-srcset" srcset="/assets/img/12-480.webp 480w,/assets/img/12-800.webp 800w,/assets/img/12-1400.webp 1400w," type="image/webp" sizes="95vw"/> <img src="/assets/img/12.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" loading="eager" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"/> </picture> </figure> </swiper-slide> </swiper-container> <h2 id="image-comparison-slider">Image Comparison Slider</h2> <p>This is a simple image comparison slider. It uses the <a href="https://img-comparison-slider.sneas.io/">img-comparison-slider</a> library. Check the <a href="https://img-comparison-slider.sneas.io/examples.html">examples page</a> for more information of what you can achieve with it.</p> <img-comparison-slider> <figure slot="first"> <picture> <source class="responsive-img-srcset" srcset="/assets/img/prof_pic-480.webp 480w,/assets/img/prof_pic-800.webp 800w,/assets/img/prof_pic-1400.webp 1400w," type="image/webp" sizes="95vw"/> <img src="/assets/img/prof_pic.jpg" class="img-fluid rounded z-depth-1" width="100%" height="auto" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"/> </picture> </figure> <figure slot="second"> <picture> <source class="responsive-img-srcset" srcset="/assets/img/prof_pic_color-480.webp 480w,/assets/img/prof_pic_color-800.webp 800w,/assets/img/prof_pic_color-1400.webp 1400w," type="image/webp" sizes="95vw"/> <img src="/assets/img/prof_pic_color.png" class="img-fluid rounded z-depth-1" width="100%" height="auto" loading="lazy" onerror="this.onerror=null; document.querySelectorAll('.responsive-img-srcset').forEach(function (n) { n.remove(); });"/> </picture> </figure> </img-comparison-slider>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="images"/><summary type="html"><![CDATA[this is what advanced image components could look like]]></summary></entry><entry><title type="html">a post with vega lite</title><link href="https://pradyot.adavi.in/blog/2024/vega-lite/" rel="alternate" type="text/html" title="a post with vega lite"/><published>2024-01-27T00:20:00+00:00</published><updated>2024-01-27T00:20:00+00:00</updated><id>https://pradyot.adavi.in/blog/2024/vega-lite</id><content type="html" xml:base="https://pradyot.adavi.in/blog/2024/vega-lite/"><![CDATA[<p>This is an example post with some <a href="https://vega.github.io/vega-lite/">vega lite</a> code.</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">vega_lite
-</span><span class="sb">{
-  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "description": "A dot plot showing each movie in the database, and the difference from the average movie rating. The display is sorted by year to visualize everything in sequential order. The graph is for all Movies before 2019.",
-  "data": {
-    "url": "https://raw.githubusercontent.com/vega/vega/main/docs/data/movies.json"
-  },
-  "transform": [
-    {"filter": "datum['IMDB Rating'] != null"},
-    {"filter": {"timeUnit": "year", "field": "Release Date", "range": [null, 2019]}},
-    {
-      "joinaggregate": [{
-        "op": "mean",
-        "field": "IMDB Rating",
-        "as": "AverageRating"
-      }]
-    },
-    {
-      "calculate": "datum['IMDB Rating'] - datum.AverageRating",
-      "as": "RatingDelta"
-    }
-  ],
-  "mark": "point",
-  "encoding": {
-    "x": {
-      "field": "Release Date",
-      "type": "temporal"
-    },
-    "y": {
-      "field": "RatingDelta",
-      "type": "quantitative",
-      "title": "Rating Delta"
-    },
-    "color": {
-      "field": "RatingDelta",
-      "type": "quantitative",
-      "scale": {"domainMid": 0},
-      "title": "Rating Delta"
-    }
-  }
-}</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>Which generates:</p> <pre><code class="language-vega_lite">{
-  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-  "description": "A dot plot showing each movie in the database, and the difference from the average movie rating. The display is sorted by year to visualize everything in sequential order. The graph is for all Movies before 2019.",
-  "data": {
-    "url": "https://raw.githubusercontent.com/vega/vega/main/docs/data/movies.json"
-  },
-  "transform": [
-    {"filter": "datum['IMDB Rating'] != null"},
-    {"filter": {"timeUnit": "year", "field": "Release Date", "range": [null, 2019]}},
-    {
-      "joinaggregate": [{
-        "op": "mean",
-        "field": "IMDB Rating",
-        "as": "AverageRating"
-      }]
-    },
-    {
-      "calculate": "datum['IMDB Rating'] - datum.AverageRating",
-      "as": "RatingDelta"
-    }
-  ],
-  "mark": "point",
-  "encoding": {
-    "x": {
-      "field": "Release Date",
-      "type": "temporal"
-    },
-    "y": {
-      "field": "RatingDelta",
-      "type": "quantitative",
-      "title": "Rating Delta"
-    },
-    "color": {
-      "field": "RatingDelta",
-      "type": "quantitative",
-      "scale": {"domainMid": 0},
-      "title": "Rating Delta"
-    }
-  }
-}
-</code></pre> <p>This plot supports both light and dark themes.</p>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="charts"/><summary type="html"><![CDATA[this is what included vega lite code could look like]]></summary></entry><entry><title type="html">a post with geojson</title><link href="https://pradyot.adavi.in/blog/2024/geojson-map/" rel="alternate" type="text/html" title="a post with geojson"/><published>2024-01-26T17:57:00+00:00</published><updated>2024-01-26T17:57:00+00:00</updated><id>https://pradyot.adavi.in/blog/2024/geojson-map</id><content type="html" xml:base="https://pradyot.adavi.in/blog/2024/geojson-map/"><![CDATA[<p>This is an example post with some <a href="https://geojson.org/">geojson</a> code. The support is provided thanks to <a href="https://leafletjs.com/">Leaflet</a>. To create your own visualization, go to <a href="https://geojson.io/">geojson.io</a>.</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">geojson
-</span><span class="sb">{
-  "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {},
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -60.11363029935569,
-              -2.904625022183211
-            ],
-            [
-              -60.11363029935569,
-              -3.162613728707967
-            ],
-            [
-              -59.820894493858034,
-              -3.162613728707967
-            ],
-            [
-              -59.820894493858034,
-              -2.904625022183211
-            ],
-            [
-              -60.11363029935569,
-              -2.904625022183211
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      }
-    }
-  ]
-}</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>Which generates:</p> <pre><code class="language-geojson">{
-  "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {},
-      "geometry": {
-        "coordinates": [
-          [
-            [
-              -60.11363029935569,
-              -2.904625022183211
-            ],
-            [
-              -60.11363029935569,
-              -3.162613728707967
-            ],
-            [
-              -59.820894493858034,
-              -3.162613728707967
-            ],
-            [
-              -59.820894493858034,
-              -2.904625022183211
-            ],
-            [
-              -60.11363029935569,
-              -2.904625022183211
-            ]
-          ]
-        ],
-        "type": "Polygon"
-      }
-    }
-  ]
-}
-</code></pre>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="charts"/><category term="maps"/><summary type="html"><![CDATA[this is what included geojson code could look like]]></summary></entry><entry><title type="html">a post with echarts</title><link href="https://pradyot.adavi.in/blog/2024/echarts/" rel="alternate" type="text/html" title="a post with echarts"/><published>2024-01-26T16:03:00+00:00</published><updated>2024-01-26T16:03:00+00:00</updated><id>https://pradyot.adavi.in/blog/2024/echarts</id><content type="html" xml:base="https://pradyot.adavi.in/blog/2024/echarts/"><![CDATA[<p>This is an example post with some <a href="https://echarts.apache.org/">echarts</a> code.</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">echarts
-</span><span class="sb">{
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://pradyot.adavi.in/feed.xml" rel="self" type="application/atom+xml"/><link href="https://pradyot.adavi.in/" rel="alternate" type="text/html" hreflang="en"/><updated>2026-12-24T18:29:48+00:00</updated><id>https://pradyot.adavi.in/feed.xml</id><title type="html">blank</title><subtitle>Personal website. Based on [*folio](https://github.com/bogoli/-folio) design. </subtitle><entry><title type="html">Small Teams, Great Products — Now Accelerated by AI</title><link href="https://pradyot.adavi.in/blog/2026/small-teams-great-products-ai/" rel="alternate" type="text/html" title="Small Teams, Great Products — Now Accelerated by AI"/><published>2026-12-24T06:30:00+00:00</published><updated>2026-12-24T06:30:00+00:00</updated><id>https://pradyot.adavi.in/blog/2026/small-teams-great-products-ai</id><content type="html" xml:base="https://pradyot.adavi.in/blog/2026/small-teams-great-products-ai/"><![CDATA[<p>My hypothesis is simple: <strong>small teams ship great products.</strong> With AI, this belief has accelerated even further.</p> <p>Spend enough time building software and leading engineering teams, and you inevitably confront a stubborn paradox: adding smart, capable people to a product rarely speeds it up proportionally. Past a surprisingly low threshold, roadmaps stretch, decisions slow down, and the product loses the sharp edges that made it feel coherent in the first place.</p> <p>Meanwhile, the evidence behind this hypothesis is too consistent to dismiss as anomalies. WhatsApp served hundreds of millions of users with roughly fifty engineers. Instagram reached thirty million users with a team of thirteen. Closer to home in Indian fintech, Zerodha built one of the country’s largest retail brokerages with a core engineering team of roughly thirty people. More recently, small, craft-focused companies like Linear and Midjourney have punched wildly above their headcount in fiercely competitive markets.</p> <p>It is tempting to attribute this purely to talent density — “just hire better people.” Talent matters, of course. But I think the deeper explanation is structural. Small teams outperform because of <strong>economics and systems dynamics</strong>: lower coordination costs, tighter incentive alignment, and faster feedback loops against reality. And for the first time in software history, AI is shifting those underlying cost curves hard enough to move the equilibrium optimal team size sharply downward.</p> <h2 id="the-combinatorics-of-coordination">The Combinatorics of Coordination</h2> <p>Every engineer knows Fred Brooks’s observation from <a href="https://en.wikipedia.org/wiki/The_Mythical_Man-Month"><em>The Mythical Man-Month</em></a>: adding people to a late project makes it later. The simplest explanation is combinatorial. In a team of <code class="language-plaintext highlighter-rouge">n</code> people, the number of bilateral communication paths grows quadratically as <code class="language-plaintext highlighter-rouge">n(n − 1) / 2</code>. A team of 4 has 6 channels to keep in sync. A team of 12 has 66. A team of 40 has 780.</p> <pre><code class="language-echarts">{
   "title": {
-    "text": "ECharts Getting Started Example"
+    "text": "Communication Paths vs. Team Size",
+    "subtext": "Bilateral channels scale quadratically as n(n − 1) / 2",
+    "left": "center",
+    "top": 4,
+    "itemGap": 6
   },
-  "responsive": true,
-  "tooltip": {},
+  "tooltip": {
+    "trigger": "axis"
+  },
   "legend": {
-    "top": "30px",
-    "data": ["sales"]
+    "top": 56,
+    "data": ["Bilateral Channels: n(n-1)/2", "Linear Headcount (n)"]
+  },
+  "grid": {
+    "left": "8%",
+    "right": "6%",
+    "top": 98,
+    "bottom": 48,
+    "containLabel": true
   },
   "xAxis": {
-    "data": ["Shirts", "Cardigans", "Chiffons", "Pants", "Heels", "Socks"]
+    "type": "category",
+    "name": "Team Size (n)",
+    "nameLocation": "middle",
+    "nameGap": 28,
+    "data": ["4", "8", "12", "16", "20", "24", "28", "32", "36", "40"]
   },
-  "yAxis": {},
+  "yAxis": {
+    "type": "value",
+    "name": "Channels",
+    "splitLine": {
+      "lineStyle": {
+        "type": "dashed",
+        "opacity": 0.25
+      }
+    }
+  },
   "series": [
     {
-      "name": "sales",
-      "type": "bar",
-      "data": [5, 20, 36, 10, 10, 20]
+      "name": "Bilateral Channels: n(n-1)/2",
+      "type": "line",
+      "smooth": true,
+      "symbol": "circle",
+      "symbolSize": 7,
+      "itemStyle": {
+        "color": "#ef4444"
+      },
+      "lineStyle": {
+        "width": 3,
+        "color": "#ef4444"
+      },
+      "areaStyle": {
+        "color": "rgba(239, 68, 68, 0.10)"
+      },
+      "data": [6, 28, 66, 120, 190, 276, 378, 496, 630, 780],
+      "markPoint": {
+        "symbolSize": 44,
+        "data": [
+          { "name": "n=4", "coord": ["4", 6], "value": "6" },
+          { "name": "n=12", "coord": ["12", 66], "value": "66" },
+          { "name": "n=40", "coord": ["40", 780], "value": "780" }
+        ]
+      },
+      "markArea": {
+        "silent": true,
+        "data": [
+          [
+            {
+              "name": "Shared Context",
+              "xAxis": "4",
+              "itemStyle": { "color": "rgba(16, 185, 129, 0.10)" },
+              "label": { "position": "insideTop", "fontSize": 11 }
+            },
+            { "xAxis": "8" }
+          ],
+          [
+            {
+              "name": "Coordination Tax Zone",
+              "xAxis": "20",
+              "itemStyle": { "color": "rgba(239, 68, 68, 0.08)" },
+              "label": { "position": "insideTop", "fontSize": 11 }
+            },
+            { "xAxis": "40" }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Linear Headcount (n)",
+      "type": "line",
+      "symbol": "none",
+      "itemStyle": {
+        "color": "#94a3b8"
+      },
+      "lineStyle": {
+        "type": "dashed",
+        "width": 2,
+        "color": "#94a3b8"
+      },
+      "data": [4, 8, 12, 16, 20, 24, 28, 32, 36, 40]
     }
   ]
-}</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>Which generates:</p> <pre><code class="language-echarts">{
+}
+</code></pre> <p><em>Bilateral communication paths <code class="language-plaintext highlighter-rouge">n(n − 1) / 2</code> grow quadratically as headcount increases, quickly dwarfing linear growth in team size.</em></p> <p>Meeting count is only the visible symptom. The real tax is <strong>context fragmentation and cognitive alignment</strong>.</p> <p>A four-person team can hold the entire product — the customer’s frustration, the system’s bottlenecks, the edge cases, and the business trade-offs — inside shared working memory. When someone spots a better abstraction on a Tuesday afternoon, the decision happens over a whiteboard in ten minutes.</p> <p>A forty-person organization cannot share working memory, so it builds proxies for it: product requirement documents, RFCs, alignment meetings, ticket handoffs, architecture boards, and cross-team SLAs. Each artifact is a rational response to scale. Yet collectively, they introduce translation loss at every boundary. By the time an idea travels from user insight to shipped code, it has been rounded down into a compromise nobody is quite passionate about.</p> <p>Great products rarely come from averaging ten reasonable perspectives. They come from coherent judgment executed end to end.</p> <h2 id="coases-boundary-inside-a-product-team">Coase’s Boundary Inside a Product Team</h2> <p>In 1937, economist Ronald Coase asked a deceptively simple question in <a href="https://en.wikipedia.org/wiki/The_Nature_of_the_Firm"><em>The Nature of the Firm</em></a>: if markets are so efficient, why do firms exist at all? His answer was transaction costs. Firms expand up to the point where the internal cost of coordinating one more person equals the cost of obtaining that capability externally.</p> <p>The same trade-off governs the size of a software team.</p> <p>Historically, building an ambitious product required bundling many narrow specialists under one roof — backend, frontend, mobile, infrastructure, data engineering, QA, design, copywriting. Acquiring or executing each discipline outside a dedicated full-time hire carried high friction and fixed cost. You accepted the quadratic coordination penalty because you had no realistic alternative.</p> <p>Over the past twenty years, that boundary steadily shifted. Cloud platforms replaced server rooms. Managed APIs commoditized payments, authentication, search, and observability. Open-source frameworks collapsed boilerplate. Each wave lowered the fixed cost of capabilities that used to require whole sub-teams — quietly shrinking the minimum viable headcount needed to ship a world-class product.</p> <pre><code class="language-mermaid">flowchart TB
+  subgraph E1["2000s: Self-Hosted Era (~30+ Specialists)"]
+    direction LR
+    E1A("Own Servers and Ops") --- E1B("Custom Auth and Billing") --- E1C("Separate Frontend, Backend, QA")
+  end
+
+  subgraph E2["2010s: Cloud and APIs Era (~10-15 Specialists)"]
+    direction LR
+    E2A("Cloud Absorbs Infra") --- E2B("APIs Absorb Plumbing") --- E2C("Leaner Product Squads")
+  end
+
+  subgraph E3["2020s: AI-Native Era (~3-5 Generalists)"]
+    direction LR
+    E3A("AI Compresses Cross-Stack Work") --- E3B("Prototypes in Hours") --- E3C("Minimal Coordination Tax")
+  end
+
+  E1 ==&gt;|"Cloud and OSS lower fixed costs"| E2
+  E2 ==&gt;|"AI collapses execution friction"| E3
+
+  classDef era1 fill:#334155,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
+  classDef era2 fill:#3730a3,stroke:#818cf8,stroke-width:1.5px,color:#ffffff
+  classDef era3 fill:#0f766e,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
+
+  class E1A,E1B,E1C era1
+  class E2A,E2B,E2C era2
+  class E3A,E3B,E3C era3
+
+  style E1 fill:transparent,stroke:#94a3b8,stroke-width:1.5px,stroke-dasharray:5 5
+  style E2 fill:transparent,stroke:#818cf8,stroke-width:1.5px,stroke-dasharray:5 5
+  style E3 fill:transparent,stroke:#2dd4bf,stroke-width:2px,stroke-dasharray:5 5
+</code></pre> <p><em>Each infrastructure wave pushed specialized capabilities outside the team boundary, steadily shrinking the minimum viable team size.</em></p> <h2 id="incentives-ownership-and-principalagent-drift">Incentives, Ownership, and Principal–Agent Drift</h2> <p>Coordination overhead explains why large teams move slowly. Incentive economics explains why they often optimize for the wrong things.</p> <p>In a small team, attribution is unambiguous and feedback from customers is immediate. If the checkout flow breaks or feels clumsy, everyone feels it directly; nobody can hide behind a swimlane. The classic collective-action problem — free-riding on others’ effort — is nearly impossible when every contributor’s work is plainly visible on the surface of the product.</p> <p>As headcount grows, the <a href="https://en.wikipedia.org/wiki/Principal%E2%80%93agent_problem">principal–agent problem</a> creeps inside the engineering org. The gap widens between the real objective (building something customers love and rely on) and the legible internal proxies used to evaluate work (story points closed, design docs authored, services launched, headcount managed).</p> <p>Worse, risk becomes asymmetric. In a large org, the downside of a bold bet that fails is often personal and visible, while the upside is diffused across layers of stakeholders. Rational actors respond by hedging: writing defensive specs, seeking broader consensus, and favoring incremental safety over decisive taste.</p> <pre><code class="language-mermaid">flowchart TB
+  subgraph Small["Small Team: Direct Reality Loop"]
+    direction LR
+    S1("Small Team: Shared Context") --&gt; S2("Ship Fast")
+    S2 --&gt; S3(["Live User Reality"])
+    S3 ==&gt;|"Direct Ownership and Signal"| S1
+  end
+
+  subgraph Large["Large Org: Layered Proxy Loop"]
+    direction LR
+    L1(["User Signal"]) --&gt; L2("PRDs and Alignment")
+    L2 --&gt; L3("Handoffs and Reviews")
+    L3 --&gt; L4("Internal Proxy Metrics")
+    L4 -.-&gt;|"Delayed and Distorted Signal"| L1
+  end
+
+  classDef good fill:#0f766e,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
+  classDef reality fill:#1d4ed8,stroke:#60a5fa,stroke-width:2px,color:#ffffff
+  classDef friction fill:#334155,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
+  classDef drift fill:#991b1b,stroke:#f87171,stroke-width:2px,color:#ffffff
+
+  class S1,S2 good
+  class S3,L1 reality
+  class L2,L3 friction
+  class L4 drift
+
+  style Small fill:transparent,stroke:#2dd4bf,stroke-width:2px,stroke-dasharray:5 5
+  style Large fill:transparent,stroke:#f87171,stroke-width:1.5px,stroke-dasharray:5 5
+</code></pre> <p><em>Small teams close the loop directly against user reality; large organizations add coordination layers where incentives gradually drift toward internal proxies.</em></p> <p>Small teams avoid this drift because they remain <strong>antifragile</strong>. They stay close enough to reality to make small, fast, reversible bets — learning directly from user behavior instead of internal debate.</p> <h2 id="how-ai-rewrites-the-equation">How AI Rewrites the Equation</h2> <p>All three forces — coordination drag, specialist silos, and incentive drift — already favored small teams. AI has pushed that conviction even further, though not for the usual headline reason. Helping engineers write code faster is nice, but typing speed was rarely what held great products back.</p> <p>AI matters because it alters three structural cost curves inside a team:</p> <ol> <li><strong>It compresses the specialist boundary.</strong> A high-agency generalist equipped with modern AI tools can credibly move across backend services, frontend interfaces, SQL analysis, infrastructure config, automated tests, and documentation without stalling in another team’s backlog. Most handoffs do not disappear because people work harder; they disappear because the work stays inside one person’s head.</li> <li><strong>It pushes the Coasean boundary inward.</strong> Huge categories of work that historically justified dedicated headcount — glue code, migrations, internal dashboards, regression harnesses, localized copy, first-pass prototypes — drop steeply in marginal execution cost. Meanwhile, the cost of human-to-human coordination stays stubbornly high. When execution gets cheap and coordination stays expensive, economic equilibrium dictates a <strong>smaller</strong> optimal team size.</li> <li><strong>It collapses the debate-to-reality loop.</strong> Previously, building a working prototype took a sprint, so teams invested weeks debating hypotheticals in slides and docs. When a functional prototype can be built and exercised in an afternoon, speculative arguments lose their reason to exist. Teams replace internal politics with empirical tests against real users.</li> </ol> <pre><code class="language-echarts">{
   "title": {
-    "text": "ECharts Getting Started Example"
+    "text": "How AI Shifts Optimal Team Size",
+    "subtext": "Illustrative cost model: Execution friction + Human coordination overhead",
+    "left": "center",
+    "top": 4,
+    "itemGap": 6
   },
-  "responsive": true,
-  "tooltip": {},
+  "tooltip": {
+    "trigger": "axis"
+  },
   "legend": {
-    "top": "30px",
-    "data": ["sales"]
+    "top": 56,
+    "data": [
+      "Pre-AI Total Friction",
+      "AI-Era Total Friction",
+      "Coordination Overhead (Unchanged)"
+    ]
+  },
+  "grid": {
+    "left": "8%",
+    "right": "6%",
+    "top": 98,
+    "bottom": 48,
+    "containLabel": true
   },
   "xAxis": {
-    "data": ["Shirts", "Cardigans", "Chiffons", "Pants", "Heels", "Socks"]
+    "type": "category",
+    "name": "Team Size (n)",
+    "nameLocation": "middle",
+    "nameGap": 28,
+    "data": ["2", "4", "6", "8", "10", "12", "14", "16", "18", "20"]
   },
-  "yAxis": {},
+  "yAxis": {
+    "type": "value",
+    "name": "Relative Friction",
+    "splitLine": {
+      "lineStyle": {
+        "type": "dashed",
+        "opacity": 0.25
+      }
+    }
+  },
   "series": [
     {
-      "name": "sales",
-      "type": "bar",
-      "data": [5, 20, 36, 10, 10, 20]
+      "name": "Pre-AI Total Friction",
+      "type": "line",
+      "smooth": true,
+      "symbol": "circle",
+      "symbolSize": 6,
+      "itemStyle": {
+        "color": "#6366f1"
+      },
+      "lineStyle": {
+        "width": 3,
+        "color": "#6366f1"
+      },
+      "data": [138.0, 94.7, 76.3, 69.0, 68.3, 72.3, 79.9, 90.6, 104.0, 120.0],
+      "markPoint": {
+        "symbolSize": 48,
+        "data": [
+          { "name": "Pre-AI Optimum", "coord": ["10", 68.3], "value": "n=10" }
+        ]
+      },
+      "markLine": {
+        "silent": true,
+        "symbol": ["none", "none"],
+        "lineStyle": {
+          "type": "dotted",
+          "width": 2,
+          "color": "#6366f1"
+        },
+        "data": [
+          {
+            "xAxis": "10",
+            "label": { "formatter": "Pre-AI Optimum", "position": "insideEndTop" }
+          }
+        ]
+      }
+    },
+    {
+      "name": "AI-Era Total Friction",
+      "type": "line",
+      "smooth": true,
+      "symbol": "circle",
+      "symbolSize": 7,
+      "itemStyle": {
+        "color": "#10b981"
+      },
+      "lineStyle": {
+        "width": 3.5,
+        "color": "#10b981"
+      },
+      "areaStyle": {
+        "color": "rgba(16, 185, 129, 0.10)"
+      },
+      "data": [23.0, 18.0, 18.8, 23.0, 30.0, 39.4, 51.1, 65.0, 81.0, 99.1],
+      "markPoint": {
+        "symbolSize": 48,
+        "data": [
+          { "name": "AI-Era Optimum", "coord": ["4", 18.0], "value": "n=4" }
+        ]
+      },
+      "markLine": {
+        "silent": true,
+        "symbol": ["none", "none"],
+        "lineStyle": {
+          "type": "dotted",
+          "width": 2,
+          "color": "#10b981"
+        },
+        "data": [
+          {
+            "xAxis": "4",
+            "label": { "formatter": "AI Optimum", "position": "insideEndTop" }
+          }
+        ]
+      },
+      "markArea": {
+        "silent": true,
+        "data": [
+          [
+            {
+              "name": "Equilibrium Shifts Left",
+              "xAxis": "4",
+              "itemStyle": { "color": "rgba(16, 185, 129, 0.08)" },
+              "label": { "position": "insideTop", "fontSize": 11 }
+            },
+            { "xAxis": "10" }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Coordination Overhead (Unchanged)",
+      "type": "line",
+      "smooth": true,
+      "symbol": "none",
+      "itemStyle": {
+        "color": "#f59e0b"
+      },
+      "lineStyle": {
+        "type": "dashed",
+        "width": 2,
+        "color": "#f59e0b"
+      },
+      "data": [0.5, 3.0, 7.5, 14.0, 22.5, 33.0, 45.5, 60.0, 76.5, 95.0]
     }
   ]
 }
-</code></pre> <p>Note that this library offer support for both light and dark themes. You can switch between them using the theme switcher in the top right corner of the page.</p>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="charts"/><summary type="html"><![CDATA[this is what included echarts code could look like]]></summary></entry><entry><title type="html">a post with chart.js</title><link href="https://pradyot.adavi.in/blog/2024/chartjs/" rel="alternate" type="text/html" title="a post with chart.js"/><published>2024-01-26T01:04:00+00:00</published><updated>2024-01-26T01:04:00+00:00</updated><id>https://pradyot.adavi.in/blog/2024/chartjs</id><content type="html" xml:base="https://pradyot.adavi.in/blog/2024/chartjs/"><![CDATA[<p>This is an example post with some <a href="https://www.chartjs.org/">chart.js</a> code.</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">chartjs
-</span><span class="sb">{
-  "type": "line",
-  "data": {
-    "labels": [
-      "January",
-      "February",
-      "March",
-      "April",
-      "May",
-      "June",
-      "July"
-    ],
-    "datasets": [
-      {
-        "label": "# of bugs",
-        "fill": false,
-        "lineTension": 0.1,
-        "backgroundColor": "rgba(75,192,192,0.4)",
-        "borderColor": "rgba(75,192,192,1)",
-        "borderCapStyle": "butt",
-        "borderDash": [],
-        "borderDashOffset": 0,
-        "borderJoinStyle": "miter",
-        "pointBorderColor": "rgba(75,192,192,1)",
-        "pointBackgroundColor": "#fff",
-        "pointBorderWidth": 1,
-        "pointHoverRadius": 5,
-        "pointHoverBackgroundColor": "rgba(75,192,192,1)",
-        "pointHoverBorderColor": "rgba(220,220,220,1)",
-        "pointHoverBorderWidth": 2,
-        "pointRadius": 1,
-        "pointHitRadius": 10,
-        "data": [
-          65,
-          59,
-          80,
-          81,
-          56,
-          55,
-          40
-        ],
-        "spanGaps": false
-      }
-    ]
-  },
-  "options": {}
-}</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>This is how it looks like:</p> <pre><code class="language-chartjs">{
-  "type": "line",
-  "data": {
-    "labels": [
-      "January",
-      "February",
-      "March",
-      "April",
-      "May",
-      "June",
-      "July"
-    ],
-    "datasets": [
-      {
-        "label": "# of bugs",
-        "fill": false,
-        "lineTension": 0.1,
-        "backgroundColor": "rgba(75,192,192,0.4)",
-        "borderColor": "rgba(75,192,192,1)",
-        "borderCapStyle": "butt",
-        "borderDash": [],
-        "borderDashOffset": 0,
-        "borderJoinStyle": "miter",
-        "pointBorderColor": "rgba(75,192,192,1)",
-        "pointBackgroundColor": "#fff",
-        "pointBorderWidth": 1,
-        "pointHoverRadius": 5,
-        "pointHoverBackgroundColor": "rgba(75,192,192,1)",
-        "pointHoverBorderColor": "rgba(220,220,220,1)",
-        "pointHoverBorderWidth": 2,
-        "pointRadius": 1,
-        "pointHitRadius": 10,
-        "data": [
-          65,
-          59,
-          80,
-          81,
-          56,
-          55,
-          40
-        ],
-        "spanGaps": false
-      }
-    ]
-  },
-  "options": {}
-}
-</code></pre> <p>Also another example chart.</p> <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="p">```</span><span class="nl">chartjs
-</span><span class="sb">{
-  "type": "doughnut",
-  "data": {
-    "labels": [
-      "Red",
-      "Blue",
-      "Yellow"
-    ],
-    "datasets": [
-      {
-        "data": [
-          300,
-          50,
-          100
-        ],
-        "backgroundColor": [
-          "#FF6384",
-          "#36A2EB",
-          "#FFCE56"
-        ],
-        "hoverBackgroundColor": [
-          "#FF6384",
-          "#36A2EB",
-          "#FFCE56"
-        ]
-      }
-    ]
-  },
-  "options": {}
-}</span>
-<span class="p">```</span>
-</code></pre></div></div> <p>Which generates:</p> <pre><code class="language-chartjs">{
-  "type": "doughnut",
-  "data": {
-    "labels": [
-      "Red",
-      "Blue",
-      "Yellow"
-    ],
-    "datasets": [
-      {
-        "data": [
-          300,
-          50,
-          100
-        ],
-        "backgroundColor": [
-          "#FF6384",
-          "#36A2EB",
-          "#FFCE56"
-        ],
-        "hoverBackgroundColor": [
-          "#FF6384",
-          "#36A2EB",
-          "#FFCE56"
-        ]
-      }
-    ]
-  },
-  "options": {}
-}
-</code></pre>]]></content><author><name></name></author><category term="sample-posts"/><category term="formatting"/><category term="charts"/><summary type="html"><![CDATA[this is what included chart.js code could look like]]></summary></entry></feed>
+</code></pre> <p><em>Illustrative economic model: AI sharply lowers execution and specialization friction on the left side of the curve while human coordination overhead on the right remains unchanged, pulling the optimal team size to the left.</em></p> <p>In short, AI does not merely raise the output of each engineer. It strips away the coordination tax that previously forced teams to grow before they could be ambitious.</p> <h2 id="the-new-bottleneck-judgment-and-verification">The New Bottleneck: Judgment and Verification</h2> <p>When execution becomes abundant, scarcity moves elsewhere. The binding constraints on a small, AI-leveraged team become <strong>problem selection, architectural judgment, product taste, and rigorous verification</strong>.</p> <p>AI is a multiplier, not a substitute for discipline. A small team with muddled priorities and weak taste will simply produce incoherent features, bloated surfaces, and subtle bugs faster than before. In high-stakes domains — payments, risk, fraud, security, distributed reliability — writing the code was never the hardest part. Knowing what <em>must</em> hold true under adversarial conditions, what edge cases will break at scale, and what <em>not</em> to build at all matters more than ever.</p> <pre><code class="language-mermaid">flowchart TB
+  subgraph Upstream["Upstream: Human Scarcity"]
+    direction LR
+    U1("Problem Selection") --- U2("Product Taste and Architecture")
+  end
+
+  subgraph Middle["Middle: AI-Compressed Execution"]
+    direction LR
+    M1("High-Agency Generalists") --&gt; M2("AI-Amplified Code, Tests, and Prototypes")
+  end
+
+  subgraph Downstream["Downstream: Human Scarcity"]
+    direction LR
+    D1("Rigorous Verification") --- D2("Edge Cases, Risk, and Reliability")
+  end
+
+  R(["Live User Reality"])
+
+  Upstream --&gt; Middle
+  Middle --&gt; Downstream
+  Downstream --&gt; R
+  R ==&gt;|"Fast Empirical Feedback"| Upstream
+
+  classDef upstream fill:#3730a3,stroke:#818cf8,stroke-width:2px,color:#ffffff
+  classDef middle fill:#0f766e,stroke:#2dd4bf,stroke-width:2px,color:#ffffff
+  classDef downstream fill:#92400e,stroke:#fbbf24,stroke-width:2px,color:#ffffff
+  classDef reality fill:#1d4ed8,stroke:#60a5fa,stroke-width:2px,color:#ffffff
+
+  class U1,U2 upstream
+  class M1,M2 middle
+  class D1,D2 downstream
+  class R reality
+
+  style Upstream fill:transparent,stroke:#818cf8,stroke-width:2px,stroke-dasharray:5 5
+  style Middle fill:transparent,stroke:#2dd4bf,stroke-width:2px,stroke-dasharray:5 5
+  style Downstream fill:transparent,stroke:#fbbf24,stroke-width:2px,stroke-dasharray:5 5
+</code></pre> <p><em>As AI compresses execution in the middle of the loop, leverage and scarcity concentrate upstream in problem selection and downstream in verification.</em></p> <p>This also poses an uncomfortable challenge for engineering leadership. For decades, organizational prestige and career progression were tethered to headcount — managing larger teams was the standard proxy for larger impact. That incentive directly fights the new economics. The highest-leverage leaders going forward will design smaller, end-to-end accountable teams with clear problem ownership, minimal handoffs, and uncompromising standards for verification.</p> <h2 id="small-by-design">Small by Design</h2> <p>For most of software history, staying small was a temporary constraint — something startups endured until funding allowed them to “scale the team.” With AI, staying small shifts from a constraint into a durable structural advantage — which is why my conviction that small teams ship great products has only grown stronger.</p> <p>Great products have always carried the unmistakable coherence of a few minds working in tight sync. The quadratic drag of coordination, the friction of specialized silos, and the quiet decay of principal–agent drift are all natural consequences of headcount. AI does not erase those laws of human organizations — it simply lets small teams refuse to pay them for far longer.</p> <p>Ambition no longer requires an army. It requires a sharp problem, tight feedback loops, strong judgment, and a small team trusted to own the whole thing.</p>]]></content><author><name></name></author><category term="engineering"/><category term="engineering-leadership"/><category term="ai"/><category term="economics"/><category term="small-teams"/><summary type="html"><![CDATA[Why coordination costs and incentives favor small teams — and how AI shrinks them further.]]></summary></entry></feed>
