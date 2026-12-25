@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://pradyot.adavi.in/feed.xml" rel="self" type="application/atom+xml"/><link href="https://pradyot.adavi.in/" rel="alternate" type="text/html" hreflang="en"/><updated>2026-12-24T18:29:48+00:00</updated><id>https://pradyot.adavi.in/feed.xml</id><title type="html">blank</title><subtitle>Personal website. Based on [*folio](https://github.com/bogoli/-folio) design. </subtitle><entry><title type="html">Small Teams, Great Products — Now Accelerated by AI</title><link href="https://pradyot.adavi.in/blog/2026/small-teams-great-products-ai/" rel="alternate" type="text/html" title="Small Teams, Great Products — Now Accelerated by AI"/><published>2026-12-24T06:30:00+00:00</published><updated>2026-12-24T06:30:00+00:00</updated><id>https://pradyot.adavi.in/blog/2026/small-teams-great-products-ai</id><content type="html" xml:base="https://pradyot.adavi.in/blog/2026/small-teams-great-products-ai/"><![CDATA[<p>My hypothesis is simple: <strong>small teams ship great products.</strong> With AI, this belief has accelerated even further.</p> <p>Spend enough time building software and leading engineering teams, and you inevitably confront a stubborn paradox: adding smart, capable people to a product rarely speeds it up proportionally. Past a surprisingly low threshold, roadmaps stretch, decisions slow down, and the product loses the sharp edges that made it feel coherent in the first place.</p> <p>Meanwhile, the evidence behind this hypothesis is too consistent to dismiss as anomalies. WhatsApp served hundreds of millions of users with roughly fifty engineers. Instagram reached thirty million users with a team of thirteen. Closer to home in Indian fintech, Zerodha built one of the country’s largest retail brokerages with a core engineering team of roughly thirty people. More recently, small, craft-focused companies like Linear and Midjourney have punched wildly above their headcount in fiercely competitive markets.</p> <p>It is tempting to attribute this purely to talent density — “just hire better people.” Talent matters, of course. But I think the deeper explanation is structural. Small teams outperform because of <strong>economics and systems dynamics</strong>: lower coordination costs, tighter incentive alignment, and faster feedback loops against reality. And for the first time in software history, AI is shifting those underlying cost curves hard enough to move the equilibrium optimal team size sharply downward.</p> <h2 id="the-combinatorics-of-coordination">The Combinatorics of Coordination</h2> <p>Every engineer knows Fred Brooks’s observation from <a href="https://en.wikipedia.org/wiki/The_Mythical_Man-Month"><em>The Mythical Man-Month</em></a>: adding people to a late project makes it later. The simplest explanation is combinatorial. In a team of <code class="language-plaintext highlighter-rouge">n</code> people, the number of bilateral communication paths grows quadratically as <code class="language-plaintext highlighter-rouge">n(n − 1) / 2</code>. A team of 4 has 6 channels to keep in sync. A team of 12 has 66. A team of 40 has 780.</p> <pre><code class="language-echarts">{
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en"><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://pradyot.adavi.in/feed.xml" rel="self" type="application/atom+xml"/><link href="https://pradyot.adavi.in/" rel="alternate" type="text/html" hreflang="en"/><updated>2026-12-25T04:12:43+00:00</updated><id>https://pradyot.adavi.in/feed.xml</id><title type="html">blank</title><subtitle>Personal website. Based on [*folio](https://github.com/bogoli/-folio) design. </subtitle><entry><title type="html">Small Teams, Great Products — Now Accelerated by AI</title><link href="https://pradyot.adavi.in/blog/2026/small-teams-great-products-ai/" rel="alternate" type="text/html" title="Small Teams, Great Products — Now Accelerated by AI"/><published>2026-12-24T06:30:00+00:00</published><updated>2026-12-24T06:30:00+00:00</updated><id>https://pradyot.adavi.in/blog/2026/small-teams-great-products-ai</id><content type="html" xml:base="https://pradyot.adavi.in/blog/2026/small-teams-great-products-ai/"><![CDATA[<p>My hypothesis is simple: <strong>small teams ship great products.</strong> With AI, this belief has accelerated even further.</p> <p>Spend enough time building software and leading engineering teams, and you inevitably confront a stubborn paradox: adding smart, capable people to a product rarely speeds it up proportionally. Past a surprisingly low threshold, roadmaps stretch, decisions slow down, and the product loses the sharp edges that made it feel coherent in the first place.</p> <p>Meanwhile, the evidence behind this hypothesis is too consistent to dismiss as anomalies. WhatsApp served hundreds of millions of users with roughly fifty engineers. Instagram reached thirty million users with a team of thirteen. Closer to home in Indian fintech, Zerodha built one of the country’s largest retail brokerages with a core engineering team of roughly thirty people. More recently, small, craft-focused companies like Linear and Midjourney have punched wildly above their headcount in fiercely competitive markets.</p> <p>It is tempting to attribute this purely to talent density — “just hire better people.” Talent matters, of course. But I think the deeper explanation is structural. Small teams outperform because of <strong>economics and systems dynamics</strong>: lower coordination costs, tighter incentive alignment, and faster feedback loops against reality. And for the first time in software history, AI is shifting those underlying cost curves hard enough to move the equilibrium optimal team size sharply downward.</p> <h2 id="the-combinatorics-of-coordination">The Combinatorics of Coordination</h2> <p>Every engineer knows Fred Brooks’s observation from <a href="https://en.wikipedia.org/wiki/The_Mythical_Man-Month"><em>The Mythical Man-Month</em></a>: adding people to a late project makes it later. The simplest explanation is combinatorial. In a team of <code class="language-plaintext highlighter-rouge">n</code> people, the number of bilateral communication paths grows quadratically as <code class="language-plaintext highlighter-rouge">n(n − 1) / 2</code>. A team of 4 has 6 channels to keep in sync. A team of 12 has 66. A team of 40 has 780.</p> <pre><code class="language-echarts">{
   "title": {
     "text": "Communication Paths vs. Team Size",
     "subtext": "Bilateral channels scale quadratically as n(n − 1) / 2",
@@ -170,7 +170,7 @@
     "itemGap": 6
   },
   "tooltip": {
-    "trigger": "axis"
+    "show": false
   },
   "legend": {
     "top": 56,
@@ -181,7 +181,7 @@
     ]
   },
   "grid": {
-    "left": "8%",
+    "left": "6%",
     "right": "6%",
     "top": 98,
     "bottom": 48,
@@ -196,11 +196,24 @@
   },
   "yAxis": {
     "type": "value",
-    "name": "Relative Friction",
+    "name": "Total Cost (Low → High)",
+    "nameLocation": "middle",
+    "nameGap": 24,
+    "axisLine": {
+      "show": true,
+      "symbol": ["none", "arrow"],
+      "symbolSize": [8, 10]
+    },
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "show": false
+    },
     "splitLine": {
       "lineStyle": {
         "type": "dashed",
-        "opacity": 0.25
+        "opacity": 0.2
       }
     }
   },
