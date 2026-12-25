@@ -253,7 +253,7 @@ AI matters because it alters three structural cost curves inside a team:
     "itemGap": 6
   },
   "tooltip": {
-    "trigger": "axis"
+    "show": false
   },
   "legend": {
     "top": 56,
@@ -264,7 +264,7 @@ AI matters because it alters three structural cost curves inside a team:
     ]
   },
   "grid": {
-    "left": "8%",
+    "left": "6%",
     "right": "6%",
     "top": 98,
     "bottom": 48,
@@ -279,11 +279,24 @@ AI matters because it alters three structural cost curves inside a team:
   },
   "yAxis": {
     "type": "value",
-    "name": "Relative Friction",
+    "name": "Total Cost (Low → High)",
+    "nameLocation": "middle",
+    "nameGap": 24,
+    "axisLine": {
+      "show": true,
+      "symbol": ["none", "arrow"],
+      "symbolSize": [8, 10]
+    },
+    "axisTick": {
+      "show": false
+    },
+    "axisLabel": {
+      "show": false
+    },
     "splitLine": {
       "lineStyle": {
         "type": "dashed",
-        "opacity": 0.25
+        "opacity": 0.2
       }
     }
   },
