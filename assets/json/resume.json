@@ -1,11 +1,11 @@
 {
   "basics": {
     "name": "Pradyot H Adavi",
-    "label": "Engineering Manager",
+    "label": "Senior Engineering Manager",
     "image": "",
     "email": "adavi.pradyot89@gmail.com",
     "url": "https://pradyot.adavi.in",
-    "summary": "A software engineer interested in the domain of system design, graphs and blockchain.",
+    "summary": "I am a software engineer and engineering leader with a keen interest in game theory and economics.",
     "profiles": [
       {
         "network": "Twitter",
@@ -18,10 +18,23 @@
     {
       "name": "Flipkart Internet Pvt Ltd",
       "location": "Bengaluru, India",
+      "position": "Senior Engineering Manager",
+      "url": "#",
+      "startDate": "2025-04-01",
+      "endDate": "",
+      "summary": "Responsible for Flipkart EMI (Affordability), Risk&Fraud engineering charter in FPG BU",
+      "highlights": [
+        "Leading a team of 28 talented engineers",
+        "Using temporal workflow engine to build robust distributed systems that power affordability use-cases"
+      ]
+    },
+    {
+      "name": "Flipkart Internet Pvt Ltd",
+      "location": "Bengaluru, India",
       "position": "Engineering Manager",
       "url": "#",
       "startDate": "2022-04-01",
-      "endDate": "",
+      "endDate": "2025-03-31",
       "summary": "Responsible for the Risk&Fraud, Flipkart-Axis Cobranded Card engineering charter in FPG BU",
       "highlights": [
         "Leading a team of 17 talented engineers",
@@ -151,32 +164,10 @@
       "url": "https://www.ijarcce.com/upload/2013/december/IJARCCE2F-A-Abhilash_ADHOC.pdf"
     },
     {
-      "name": "System and Method for Facilitating Data Sharing ( Filed )",
+      "name": "System and Method for Facilitating Data Sharing",
       "publisher": "Indian Patent Office",
       "releaseDate": "2021-07-14",
       "url": "https://ipindia.gov.in/"
-    }
-  ],
-  "interests": [
-    {
-      "name": "Distributed System Design",
-      "icon": "fa-solid fa-tag",
-      "keywords": ["Distributed Caching", "Data Sharing"]
-    },
-    {
-      "name": "Data Structures",
-      "icon": "fa-solid fa-tag",
-      "keywords": ["Bloom filter", "Merkle Tree", "Prolly Tree"]
-    },
-    {
-      "name": "Graphs",
-      "icon": "fa-solid fa-tag",
-      "keywords": ["Janus Graph", "Gremlin"]
-    },
-    {
-      "name": "Blockchain",
-      "icon": "fa-solid fa-tag",
-      "keywords": ["Hyperledger Fabric", "Solidity"]
     }
   ]
 }
